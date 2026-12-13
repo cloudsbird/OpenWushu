@@ -12,9 +12,11 @@ en:
     license: Content licensed CC BY-SA 4.0
     source_code: Source code on GitHub
   routines:
+    group: Junior %{letter}
     index:
       title: Compulsory routines
-      collection: IWUF 1st Compulsory Routines
+      groups: Competition group
+      ages: ages %{ages}
       lead: An open, community-maintained study reference for standard wushu routines. Names are always kept in Chinese with pinyin; translations in English or Bahasa Indonesia.
       search: Search routines and movements
       search_placeholder: Try “lan que wei”, 揽雀尾 or “bird’s tail”
@@ -32,7 +34,7 @@ en:
     header:
       breadcrumb: Breadcrumb
       sections: Routine sections
-      summary: "%{count} movements · %{duration} · IWUF 1st compulsory routine · %{sections}"
+      summary: "%{count} movements · %{duration} · %{collection} · %{sections}"
       learn: Learn
       movements: Movements
     count:

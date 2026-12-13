@@ -33,7 +33,7 @@ class ReviewsController < ApplicationController
   end
 
   def set_revision
-    @revision = Revision.includes(:author, movement: :routine).find(params[:id])
+    @revision = Revision.includes(:author, movement: { routine: :collection }).find(params[:id])
   end
 
   def forbid_own

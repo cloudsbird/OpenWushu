@@ -81,6 +81,19 @@ en:
       deleted: "%{name}’s account was deleted."
       not_yourself: You can’t suspend, demote or delete your own account.
       last_admin: This is the only active admin. Make someone else an admin first.
+    collections:
+      edit: Edit group
+      saved: "%{name} saved."
+      fields:
+        name_en: Set name (English)
+        name_id: Set name (Indonesian)
+        source: Source
+        ages: Ages
+      hints:
+        name_en: The routine set this group performs, shown under the library title, e.g. “IWUF 1st Compulsory Routines”.
+        name_id: The same in Indonesian.
+        source: The book every movement reference in this group starts with, as contributors should cite it.
+        ages: Optional, as the group’s competition rules set it, e.g. “8–11”. Shown next to the set name.
     routines:
       lead: Only published routines are shown in the library’s Learn tab. A routine needs its movement list before it can be published.
       columns:

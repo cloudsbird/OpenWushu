@@ -81,6 +81,19 @@ id:
       deleted: Akun %{name} sudah dihapus.
       not_yourself: Anda tidak bisa menangguhkan, menurunkan peran, atau menghapus akun sendiri.
       last_admin: Ini satu-satunya admin aktif. Jadikan orang lain admin terlebih dahulu.
+    collections:
+      edit: Ubah kelompok
+      saved: "%{name} disimpan."
+      fields:
+        name_en: Nama rangkaian (Inggris)
+        name_id: Nama rangkaian (Indonesia)
+        source: Sumber
+        ages: Usia
+      hints:
+        name_en: Kumpulan rangkaian yang dimainkan kelompok ini, tampil di bawah judul pustaka, mis. “IWUF 1st Compulsory Routines”.
+        name_id: Sama, dalam bahasa Indonesia.
+        source: Buku yang menjadi awal setiap rujukan gerakan di kelompok ini, sebagaimana kontributor harus mengutipnya.
+        ages: Opsional, sesuai aturan pertandingan kelompok ini, mis. “8–11”. Tampil di samping nama rangkaian.
     routines:
       lead: Hanya rangkaian yang diterbitkan yang tampil dengan tab Belajar di pustaka. Rangkaian perlu daftar gerakannya sebelum bisa diterbitkan.
       columns:

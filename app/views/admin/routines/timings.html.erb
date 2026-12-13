@@ -1,7 +1,7 @@
 <% content_for :title, "#{@routine.name_zh} · #{t("admin.routines.timings.title")}" %>
 <main class="container">
   <%= render "admin/shared/header", tab: :routines %>
-  <p class="breadcrumb"><%= link_to t("admin.routines.back"), admin_routines_path %> · <%= link_to @routine.name_zh, edit_admin_routine_path(@routine) %></p>
+  <p class="breadcrumb"><%= link_to t("admin.routines.back"), admin_routines_path %> · <%= link_to @routine.name_zh, edit_admin_routine_path(@routine.id) %></p>
 
   <section class="panel admin-panel" data-controller="timing-editor" data-action="keydown@window->timing-editor#key">
     <h2 class="heading heading--ruled"><span class="heading__zh">动作时间</span><span class="heading__tr"><%= @routine.name_zh %> · <%= t("admin.routines.timings.title") %></span></h2>
@@ -59,7 +59,7 @@
       </div>
     </details>
 
-    <%= form_with url: timings_admin_routine_path(@routine), method: :patch, scope: :timings, class: "form", id: "timing-form" do |form| %>
+    <%= form_with url: timings_admin_routine_path(@routine.id), method: :patch, scope: :timings, class: "form", id: "timing-form" do |form| %>
       <table class="table timing-table">
         <thead>
           <tr>
@@ -94,7 +94,7 @@
       </table>
       <div class="admin-actions admin-actions--row">
         <%= form.submit t("admin.save"), class: "btn btn--accent" %>
-        <% if @routine.published? %><%= link_to t("admin.routines.view"), routine_path(@routine), class: "btn" %><% end %>
+        <% if @routine.published? %><%= link_to t("admin.routines.view"), routine_path(@routine.collection, @routine), class: "btn" %><% end %>
       </div>
     <% end %>
     </div>

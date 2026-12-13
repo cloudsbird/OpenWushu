@@ -78,7 +78,7 @@ Where things are:
 - `config/locales/{en,id}.yml`: UI strings. Chinese labels stay in the views and are never translated. `auth.{en,id}.yml` holds the account pages and emails.
 - `app/controllers/admin/` and `app/models/setting.rb`: the admin panel and the one-row site settings.
 - Accounts use Rails' built-in authentication plus sign-up and email verification (`RegistrationsController`, `EmailVerificationsController`). Reading never needs an account. Unverified members can sign in but not post (`User#verified?`).
-- `db/seeds/routines/<slug>.json`: seed content, one file per routine of the IWUF 1st compulsory routines. Movement names and order come from the reference book; descriptions are in our own words and cite its pages. Re-running `db:seed` fills only blank fields.
+- `db/seeds/collections.json` and `db/seeds/routines/<collection>/<slug>.json`: seed content, one folder per competition group (`junior-b`: the IWUF 1st compulsory routines; `junior-c`: the IWUF elementary routines) and one file per routine. Movement names and order come from each group's reference book; descriptions are in our own words and cite its pages. Re-running `db:seed` fills only blank fields.
 
 ## License
 

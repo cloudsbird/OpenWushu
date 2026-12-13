@@ -17,7 +17,8 @@ class RoutineTest < ActiveSupport::TestCase
       "https://evil.example/watch?v=dQw4w9WgXcQ" => nil,
       "not a link" => nil
     }.each do |url, id|
-      assert_equal id, Routine.youtube_id_from(url), url
+      # Minitest 6.1 fails assert_equal with nil
+      id ? assert_equal(id, Routine.youtube_id_from(url), url) : assert_nil(Routine.youtube_id_from(url), url)
     end
   end
 

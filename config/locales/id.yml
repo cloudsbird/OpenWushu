@@ -10,9 +10,11 @@ id:
     license: Konten berlisensi CC BY-SA 4.0
     source_code: Kode sumber di GitHub
   routines:
+    group: Junior %{letter}
     index:
       title: Rangkaian wajib
-      collection: Rangkaian Wajib IWUF ke-1
+      groups: Kelompok pertandingan
+      ages: usia %{ages}
       lead: Referensi belajar terbuka yang dikelola komunitas untuk rangkaian standar wushu. Nama selalu ditulis dalam bahasa Tionghoa beserta pinyin; terjemahan dalam bahasa Inggris atau Bahasa Indonesia.
       search: Cari rangkaian dan gerakan
       search_placeholder: Coba “lan que wei”, 揽雀尾 atau “ekor burung”
@@ -30,7 +32,7 @@ id:
     header:
       breadcrumb: Navigasi
       sections: Bagian rangkaian
-      summary: "%{count} gerakan · %{duration} · Rangkaian wajib IWUF ke-1 · %{sections}"
+      summary: "%{count} gerakan · %{duration} · %{collection} · %{sections}"
       learn: Belajar
       movements: Gerakan
     count:

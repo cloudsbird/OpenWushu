@@ -1,0 +1,833 @@
+{
+  "routine": {
+    "slug": "staff",
+    "style": "chang",
+    "name_zh": "初级棍术",
+    "name_pinyin": "Chūjí gùnshù",
+    "name_en": "Elementary Staff",
+    "name_id": "Toya Dasar",
+    "card_zh": "棍",
+    "position": 13,
+    "reference_page": 490,
+    "reference_figure": "D",
+    "status": "awaiting"
+  },
+  "movements": [
+    {
+      "number": 1,
+      "section": 0,
+      "book_number": null,
+      "name_zh": "起势",
+      "name_pinyin": "Qǐshì",
+      "name_en": "Commencing Form",
+      "name_id": "Sikap Pembuka",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Staff, p. 491, 图 D-185 to D-186",
+      "start_sec": 0.0,
+      "end_sec": 5.0
+    },
+    {
+      "number": 2,
+      "section": 1,
+      "book_number": 1,
+      "name_zh": "弓步劈棍",
+      "name_pinyin": "Gōngbù pīgùn",
+      "name_en": "Gongbu, Chop with the Staff",
+      "name_id": "Gongbu, Bacok dengan Toya",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Staff, p. 492, 图 D-187",
+      "start_sec": 5.0,
+      "end_sec": 8.0
+    },
+    {
+      "number": 3,
+      "section": 1,
+      "book_number": 2,
+      "name_zh": "弓步撩棍",
+      "name_pinyin": "Gōngbù liāogùn",
+      "name_en": "Gongbu, Upward Swing",
+      "name_id": "Gongbu, Ayunan ke Atas",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Staff, p. 492, 图 D-188 to D-189",
+      "start_sec": 8.0,
+      "end_sec": 13.0
+    },
+    {
+      "number": 4,
+      "section": 1,
+      "book_number": 3,
+      "name_zh": "虚步上拨棍",
+      "name_pinyin": "Xūbù shàng bōgùn",
+      "name_en": "Xubu, High Deflection",
+      "name_id": "Xubu, Tepisan Tinggi",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Staff, p. 492–493, 图 D-190 to D-191",
+      "start_sec": 13.0,
+      "end_sec": 18.0
+    },
+    {
+      "number": 5,
+      "section": 1,
+      "book_number": 4,
+      "name_zh": "虚步把拨棍",
+      "name_pinyin": "Xūbù bǎ bōgùn",
+      "name_en": "Xubu, Deflect with the Butt",
+      "name_id": "Xubu, Tepis dengan Pangkal",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Staff, p. 494–495, 图 D-192 to D-193",
+      "start_sec": 18.0,
+      "end_sec": 23.0
+    },
+    {
+      "number": 6,
+      "section": 1,
+      "book_number": 5,
+      "name_zh": "插步抡劈棍",
+      "name_pinyin": "Chābù lūn pīgùn",
+      "name_en": "Chabu, Swinging Chop",
+      "name_id": "Chabu, Bacokan Berputar",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Staff, p. 496–497, 图 D-194 to D-196",
+      "start_sec": 23.0,
+      "end_sec": 30.5
+    },
+    {
+      "number": 7,
+      "section": 1,
+      "book_number": 6,
+      "name_zh": "翻身抡劈棍",
+      "name_pinyin": "Fānshēn lūn pīgùn",
+      "name_en": "Turn Over, Swinging Chop",
+      "name_id": "Balik Badan, Bacokan Berputar",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Staff, p. 497–498, 图 D-197",
+      "start_sec": 30.5,
+      "end_sec": 33.5
+    },
+    {
+      "number": 8,
+      "section": 1,
+      "book_number": 7,
+      "name_zh": "马步平抡棍",
+      "name_pinyin": "Mǎbù píng lūngùn",
+      "name_en": "Mabu, Level Swing",
+      "name_id": "Mabu, Putaran Datar",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Staff, p. 499, 图 D-198 to D-199",
+      "start_sec": 33.5,
+      "end_sec": 38.5
+    },
+    {
+      "number": 9,
+      "section": 1,
+      "book_number": 8,
+      "name_zh": "跳步半抡劈棍",
+      "name_pinyin": "Tiàobù bàn lūn pīgùn",
+      "name_en": "Tiaobu, Half-Swing Chop",
+      "name_id": "Tiaobu, Bacokan Setengah Putaran",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Staff, p. 499–500, 图 D-200",
+      "start_sec": 38.5,
+      "end_sec": 41.5
+    },
+    {
+      "number": 10,
+      "section": 2,
+      "book_number": 9,
+      "name_zh": "单手抡劈棍",
+      "name_pinyin": "Dānshǒu lūn pīgùn",
+      "name_en": "One-Hand Swinging Chop",
+      "name_id": "Bacokan Berputar Satu Tangan",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Staff, p. 501–502, 图 D-201 to D-203",
+      "start_sec": 41.5,
+      "end_sec": 49.0
+    },
+    {
+      "number": 11,
+      "section": 2,
+      "book_number": 10,
+      "name_zh": "提膝把劈棍",
+      "name_pinyin": "Tíxī bǎ pīgùn",
+      "name_en": "Knee Lift, Chop with the Butt",
+      "name_id": "Angkat Lutut, Bacok dengan Pangkal",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Staff, p. 503, 图 D-204 to D-205",
+      "start_sec": 49.0,
+      "end_sec": 54.0
+    },
+    {
+      "number": 12,
+      "section": 2,
+      "book_number": 11,
+      "name_zh": "弓步抡劈棍",
+      "name_pinyin": "Gōngbù lūn pīgùn",
+      "name_en": "Gongbu, Swinging Chop",
+      "name_id": "Gongbu, Bacokan Berputar",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Staff, p. 504, 图 D-206 to D-208",
+      "start_sec": 54.0,
+      "end_sec": 61.5
+    },
+    {
+      "number": 13,
+      "section": 2,
+      "book_number": 12,
+      "name_zh": "弓步背棍",
+      "name_pinyin": "Gōngbù bèigùn",
+      "name_en": "Gongbu, Staff Behind the Back",
+      "name_id": "Gongbu, Toya di Punggung",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Staff, p. 506, 图 D-209 to D-213",
+      "start_sec": 61.5,
+      "end_sec": 74.0
+    },
+    {
+      "number": 14,
+      "section": 2,
+      "book_number": 13,
+      "name_zh": "挑把棍",
+      "name_pinyin": "Tiǎobǎgùn",
+      "name_en": "Flick Up with the Butt",
+      "name_id": "Cungkil dengan Pangkal",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Staff, p. 509, 图 D-214 to D-216",
+      "start_sec": 74.0,
+      "end_sec": 81.5
+    },
+    {
+      "number": 15,
+      "section": 2,
+      "book_number": 14,
+      "name_zh": "转身弓步戳棍",
+      "name_pinyin": "Zhuǎnshēn gōngbù chuōgùn",
+      "name_en": "Turn, Gongbu Jab",
+      "name_id": "Berbalik, Gongbu Sodokan",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Staff, p. 510–511, 图 D-217 to D-219",
+      "start_sec": 81.5,
+      "end_sec": 89.0
+    },
+    {
+      "number": 16,
+      "section": 2,
+      "book_number": 15,
+      "name_zh": "踢腿撩棍",
+      "name_pinyin": "Tītuǐ liāogùn",
+      "name_en": "Kick, Upward Swing",
+      "name_id": "Tendang, Ayunan ke Atas",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Staff, p. 512, 图 D-220 to D-221",
+      "start_sec": 89.0,
+      "end_sec": 94.0
+    },
+    {
+      "number": 17,
+      "section": 2,
+      "book_number": 16,
+      "name_zh": "弓步拉棍",
+      "name_pinyin": "Gōngbù lāgùn",
+      "name_en": "Gongbu, Pull the Staff",
+      "name_id": "Gongbu, Tarik Toya",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Staff, p. 513–514, 图 D-222 to D-223",
+      "start_sec": 94.0,
+      "end_sec": 99.0
+    },
+    {
+      "number": 18,
+      "section": 3,
+      "book_number": 17,
+      "name_zh": "提膝拦棍",
+      "name_pinyin": "Tíxī lángùn",
+      "name_en": "Knee Lift, Parry",
+      "name_id": "Angkat Lutut, Tangkis",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Staff, p. 515–516, 图 D-224 to D-226",
+      "start_sec": 99.0,
+      "end_sec": 106.5
+    },
+    {
+      "number": 19,
+      "section": 3,
+      "book_number": 18,
+      "name_zh": "插步抡把劈棍",
+      "name_pinyin": "Chābù lūn bǎ pīgùn",
+      "name_en": "Chabu, Swinging Butt Chop",
+      "name_id": "Chabu, Bacokan Pangkal Berputar",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Staff, p. 516–518, 图 D-227 to D-230",
+      "start_sec": 106.5,
+      "end_sec": 116.5
+    },
+    {
+      "number": 20,
+      "section": 3,
+      "book_number": 19,
+      "name_zh": "马步抡劈棍",
+      "name_pinyin": "Mǎbù lūn pīgùn",
+      "name_en": "Mabu, Swinging Chop",
+      "name_id": "Mabu, Bacokan Berputar",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Staff, p. 519, 图 D-231 to D-232",
+      "start_sec": 116.5,
+      "end_sec": 121.5
+    },
+    {
+      "number": 21,
+      "section": 3,
+      "book_number": 20,
+      "name_zh": "翻身马步抡劈棍",
+      "name_pinyin": "Fānshēn mǎbù lūn pīgùn",
+      "name_en": "Turn Over, Mabu Swinging Chop",
+      "name_id": "Balik Badan, Mabu Bacokan Berputar",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Staff, p. 520–521, 图 D-233 to D-235",
+      "start_sec": 121.5,
+      "end_sec": 129.0
+    },
+    {
+      "number": 22,
+      "section": 3,
+      "book_number": 21,
+      "name_zh": "上步右撩棍",
+      "name_pinyin": "Shàngbù yòu liāogùn",
+      "name_en": "Shangbu, Upward Swing Right",
+      "name_id": "Shangbu, Ayunan ke Atas Kanan",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Staff, p. 522–523, 图 D-236 to D-237",
+      "start_sec": 129.0,
+      "end_sec": 134.0
+    },
+    {
+      "number": 23,
+      "section": 3,
+      "book_number": 22,
+      "name_zh": "上步左撩棍",
+      "name_pinyin": "Shàngbù zuǒ liāogùn",
+      "name_en": "Shangbu, Upward Swing Left",
+      "name_id": "Shangbu, Ayunan ke Atas Kiri",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Staff, p. 524, 图 D-238 to D-239",
+      "start_sec": 134.0,
+      "end_sec": 139.0
+    },
+    {
+      "number": 24,
+      "section": 3,
+      "book_number": 23,
+      "name_zh": "转身仆步摔棍",
+      "name_pinyin": "Zhuǎnshēn pūbù shuāigùn",
+      "name_en": "Turn, Pubu Slam",
+      "name_id": "Berbalik, Pubu Membanting",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Staff, p. 524–526, 图 D-240 to D-242",
+      "start_sec": 139.0,
+      "end_sec": 146.5
+    },
+    {
+      "number": 25,
+      "section": 3,
+      "book_number": 24,
+      "name_zh": "弓步崩棍",
+      "name_pinyin": "Gōngbù bēnggùn",
+      "name_en": "Gongbu, Snap the Staff Up",
+      "name_id": "Gongbu, Sentak Toya ke Atas",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Staff, p. 526, 图 D-243",
+      "start_sec": 146.5,
+      "end_sec": 149.5
+    },
+    {
+      "number": 26,
+      "section": 4,
+      "book_number": 25,
+      "name_zh": "马步把劈棍",
+      "name_pinyin": "Mǎbù bǎ pīgùn",
+      "name_en": "Mabu, Chop with the Butt",
+      "name_id": "Mabu, Bacok dengan Pangkal",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Staff, p. 528, 图 D-244 to D-245",
+      "start_sec": 149.5,
+      "end_sec": 154.5
+    },
+    {
+      "number": 27,
+      "section": 4,
+      "book_number": 26,
+      "name_zh": "歇步半抡劈棍",
+      "name_pinyin": "Xiēbù bàn lūn pīgùn",
+      "name_en": "Xiebu, Half-Swing Chop",
+      "name_id": "Xiebu, Bacokan Setengah Putaran",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Staff, p. 529, 图 D-246",
+      "start_sec": 154.5,
+      "end_sec": 157.5
+    },
+    {
+      "number": 28,
+      "section": 4,
+      "book_number": 27,
+      "name_zh": "左平舞花棍",
+      "name_pinyin": "Zuǒ píng wǔhuāgùn",
+      "name_en": "Level Figure-Eight Spin, Left",
+      "name_id": "Putaran Angka Delapan Datar, Kiri",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Staff, p. 530–531, 图 D-247 to D-249",
+      "start_sec": 157.5,
+      "end_sec": 165.0
+    },
+    {
+      "number": 29,
+      "section": 4,
+      "book_number": 28,
+      "name_zh": "右平舞花棍",
+      "name_pinyin": "Yòu píng wǔhuāgùn",
+      "name_en": "Level Figure-Eight Spin, Right",
+      "name_id": "Putaran Angka Delapan Datar, Kanan",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Staff, p. 532–533, 图 D-250 to D-253",
+      "start_sec": 165.0,
+      "end_sec": 175.0
+    },
+    {
+      "number": 30,
+      "section": 4,
+      "book_number": 29,
+      "name_zh": "插步下点棍",
+      "name_pinyin": "Chābù xià diǎngùn",
+      "name_en": "Chabu, Low Peck",
+      "name_id": "Chabu, Patukan Rendah",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Staff, p. 535, 图 D-254",
+      "start_sec": 175.0,
+      "end_sec": 178.0
+    },
+    {
+      "number": 31,
+      "section": 4,
+      "book_number": 30,
+      "name_zh": "弓步下点棍",
+      "name_pinyin": "Gōngbù xià diǎngùn",
+      "name_en": "Gongbu, Low Peck",
+      "name_id": "Gongbu, Patukan Rendah",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Staff, p. 536, 图 D-255",
+      "start_sec": 178.0,
+      "end_sec": 181.0
+    },
+    {
+      "number": 32,
+      "section": 4,
+      "book_number": 31,
+      "name_zh": "插步下戳棍",
+      "name_pinyin": "Chābù xià chuōgùn",
+      "name_en": "Chabu, Low Jab",
+      "name_id": "Chabu, Sodokan Rendah",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Staff, p. 536, 图 D-256",
+      "start_sec": 181.0,
+      "end_sec": 184.0
+    },
+    {
+      "number": 33,
+      "section": 4,
+      "book_number": 32,
+      "name_zh": "提膝拦棍",
+      "name_pinyin": "Tíxī lángùn",
+      "name_en": "Knee Lift, Parry",
+      "name_id": "Angkat Lutut, Tangkis",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Staff, p. 537, 图 D-257 to D-258",
+      "start_sec": 184.0,
+      "end_sec": 189.0
+    },
+    {
+      "number": 34,
+      "section": 99,
+      "book_number": null,
+      "name_zh": "收势",
+      "name_pinyin": "Shōushì",
+      "name_en": "Closing Form",
+      "name_id": "Sikap Penutup",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Staff, p. 537–538, 图 D-259 to D-260",
+      "start_sec": 189.0,
+      "end_sec": 194.0
+    }
+  ]
+}

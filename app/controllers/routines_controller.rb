@@ -2,8 +2,13 @@ class RoutinesController < ApplicationController
   allow_unauthenticated_access
   before_action :set_routine, only: %i[show movements]
 
+  # The library of one group (/junior-c). The home page opens the group the visitor last chose or
+  # studied, so a Junior C learner lands on Junior C. Search covers every group.
   def index
-    @routines = Routine.ordered.includes(:movements).group_by(&:style)
+    @collections = Collection.ordered.to_a
+    @collection = library_collection
+    cookies.permanent[:group] = @collection.slug if params[:collection_id]
+    @routines = @collection ? @collection.routines.includes(:movements).group_by(&:style) : {}
     @query = params[:q].to_s.strip
     @results = MovementSearch.new(@query).results if @query.present?
   end
@@ -23,7 +28,18 @@ class RoutinesController < ApplicationController
 
   private
 
+  # nil only before the seeds have run
+  def library_collection
+    if params[:collection_id]
+      @collections.find { |c| c.slug == params[:collection_id] } || raise(ActiveRecord::RecordNotFound)
+    else
+      @collections.find { |c| c.slug == cookies[:group] } || @collections.first
+    end
+  end
+
+  # Opening a routine also makes its group the one the library opens on
   def set_routine
-    @routine = Routine.published.find_by!(slug: params[:id])
+    @routine = Collection.find_by!(slug: params[:collection_id]).routines.published.find_by!(slug: params[:id])
+    cookies.permanent[:group] = @routine.collection.slug
   end
 end

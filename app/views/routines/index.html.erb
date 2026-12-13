@@ -1,16 +1,27 @@
-<% content_for :title, "规定套路 · #{t(".title")}" %>
+<% content_for :title, [ "规定套路", @collection&.name_zh, t(".title") ].compact.join(" · ") %>
 <main class="container container--library">
   <section class="lib-hero">
     <div class="lib-hero__title">
       <h1 class="vtitle">规定套路</h1>
       <div class="lib-hero__text">
+        <% if @collections.many? %>
+          <nav class="tabs group-switch" aria-label="<%= t(".groups") %>">
+            <% @collections.each do |collection| %>
+              <%= link_to library_path(collection), class: "segmented__item", "aria-current": (collection == @collection ? "page" : nil) do %>
+                <span class="zh"><%= collection.name_zh %></span>&nbsp;· <%= group_name(collection) %>
+              <% end %>
+            <% end %>
+          </nav>
+        <% end %>
         <p class="lib-hero__en"><%= t(".title") %></p>
-        <p class="lib-hero__collection"><%= t(".collection") %></p>
+        <% if @collection %>
+          <p class="lib-hero__collection"><%= group_name(@collection) %> · <%= @collection.name_tr %><% if @collection.ages %> · <%= t(".ages", ages: @collection.ages) %><% end %></p>
+        <% end %>
         <p class="py">Guīdìng tàolù</p>
         <p class="lib-hero__lead"><%= t(".lead") %></p>
       </div>
     </div>
-    <%= form_with url: routines_path, method: :get, class: "search", role: "search" do |f| %>
+    <%= form_with url: @collection ? library_path(@collection) : root_path, method: :get, class: "search", role: "search" do |f| %>
       <%= f.label :q, t(".search") %>
       <div class="search__row">
         <%= f.search_field :q, value: @query, class: "input", placeholder: t(".search_placeholder") %>
@@ -27,11 +38,11 @@
       <% end %>
       <div class="results">
         <% @results.each do |m| %>
-          <%= link_to routine_path(m.routine, m: m.number), class: "panel result" do %>
+          <%= link_to routine_path(m.routine.collection, m.routine, m: m.number), class: "panel result" do %>
             <span class="result__num"><%= m.number %></span>
             <span style="display: flex; flex-direction: column">
               <span class="zh" style="font-weight: 600; font-size: 17px"><%= m.name_zh %> <span class="py" style="font-size: 14px; font-weight: 400"><%= m.name_pinyin %></span></span>
-              <span class="muted" style="font-size: 13px"><%= m.name_tr %> · <%= m.routine.name_zh %></span>
+              <span class="muted" style="font-size: 13px"><%= m.name_tr %> · <%= m.routine.name_zh %><% if @collections.many? %> <span class="badge"><%= m.routine.collection.name_zh %></span><% end %></span>
             </span>
           <% end %>
         <% end %>

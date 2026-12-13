@@ -7,7 +7,7 @@
   <% if @revision.note %><p style="margin: 6px 0 0; font-size: 15px"><%= t(".note") %>: <%= @revision.note %></p><% end %>
 </div>
 <% if @revision.published? %>
-  <%= render "shared/mail_button", url: routine_url(movement.routine, m: movement.number), label: t(".cta_published") %>
+  <%= render "shared/mail_button", url: routine_url(movement.routine.collection, movement.routine, m: movement.number), label: t(".cta_published") %>
 <% else %>
   <%= render "shared/mail_button", url: contributions_url, label: t(".cta_other") %>
 <% end %>

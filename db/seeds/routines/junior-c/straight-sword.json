@@ -1,0 +1,833 @@
+{
+  "routine": {
+    "slug": "straight-sword",
+    "style": "chang",
+    "name_zh": "初级剑术",
+    "name_pinyin": "Chūjí jiànshù",
+    "name_en": "Elementary Straight Sword",
+    "name_id": "Pedang Dasar",
+    "card_zh": "剑",
+    "position": 12,
+    "reference_page": 363,
+    "reference_figure": "C",
+    "status": "awaiting"
+  },
+  "movements": [
+    {
+      "number": 1,
+      "section": 0,
+      "book_number": null,
+      "name_zh": "起势",
+      "name_pinyin": "Qǐshì",
+      "name_en": "Commencing Form",
+      "name_id": "Sikap Pembuka",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Straight Sword, p. 364–367, 图 C-254 to C-262",
+      "start_sec": 0.0,
+      "end_sec": 22.5
+    },
+    {
+      "number": 2,
+      "section": 1,
+      "book_number": 1,
+      "name_zh": "弓步直刺",
+      "name_pinyin": "Gōngbù zhícì",
+      "name_en": "Gongbu, Straight Thrust",
+      "name_id": "Gongbu, Tusukan Lurus",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Straight Sword, p. 368, 图 C-263",
+      "start_sec": 22.5,
+      "end_sec": 25.5
+    },
+    {
+      "number": 3,
+      "section": 1,
+      "book_number": 2,
+      "name_zh": "回身后劈",
+      "name_pinyin": "Huíshēn hòupī",
+      "name_en": "Turn Back, Chop Behind",
+      "name_id": "Berbalik, Bacok ke Belakang",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Straight Sword, p. 369, 图 C-264",
+      "start_sec": 25.5,
+      "end_sec": 28.5
+    },
+    {
+      "number": 4,
+      "section": 1,
+      "book_number": 3,
+      "name_zh": "弓步平抹",
+      "name_pinyin": "Gōngbù píngmǒ",
+      "name_en": "Gongbu, Level Wipe",
+      "name_id": "Gongbu, Usapan Datar",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Straight Sword, p. 369–370, 图 C-265",
+      "start_sec": 28.5,
+      "end_sec": 31.5
+    },
+    {
+      "number": 5,
+      "section": 1,
+      "book_number": 4,
+      "name_zh": "弓步左撩",
+      "name_pinyin": "Gōngbù zuǒliāo",
+      "name_en": "Gongbu, Upward Slice Left",
+      "name_id": "Gongbu, Sabetan ke Atas Kiri",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Straight Sword, p. 371, 图 C-266 to C-267",
+      "start_sec": 31.5,
+      "end_sec": 36.5
+    },
+    {
+      "number": 6,
+      "section": 1,
+      "book_number": 5,
+      "name_zh": "提膝平斩",
+      "name_pinyin": "Tíxī píngzhǎn",
+      "name_en": "Knee Lift, Level Chop",
+      "name_id": "Angkat Lutut, Tebasan Datar",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Straight Sword, p. 372, 图 C-268",
+      "start_sec": 36.5,
+      "end_sec": 39.5
+    },
+    {
+      "number": 7,
+      "section": 1,
+      "book_number": 6,
+      "name_zh": "回身下刺",
+      "name_pinyin": "Huíshēn xiàcì",
+      "name_en": "Turn Back, Low Thrust",
+      "name_id": "Berbalik, Tusukan Rendah",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Straight Sword, p. 372–373, 图 C-269",
+      "start_sec": 39.5,
+      "end_sec": 42.5
+    },
+    {
+      "number": 8,
+      "section": 1,
+      "book_number": 7,
+      "name_zh": "挂剑直刺",
+      "name_pinyin": "Guàjiàn zhícì",
+      "name_en": "Hook the Sword, Straight Thrust",
+      "name_id": "Kait Pedang, Tusukan Lurus",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Straight Sword, p. 374–375, 图 C-270 to C-272",
+      "start_sec": 42.5,
+      "end_sec": 50.0
+    },
+    {
+      "number": 9,
+      "section": 1,
+      "book_number": 8,
+      "name_zh": "虚步架剑",
+      "name_pinyin": "Xūbù jiàjiàn",
+      "name_en": "Xubu, Block Up",
+      "name_id": "Xubu, Tangkis ke Atas",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Straight Sword, p. 375–376, 图 C-273 to C-274",
+      "start_sec": 50.0,
+      "end_sec": 55.0
+    },
+    {
+      "number": 10,
+      "section": 2,
+      "book_number": 9,
+      "name_zh": "虚步平劈",
+      "name_pinyin": "Xūbù píngpī",
+      "name_en": "Xubu, Horizontal Chop",
+      "name_id": "Xubu, Bacokan Mendatar",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Straight Sword, p. 376–377, 图 C-275",
+      "start_sec": 55.0,
+      "end_sec": 58.0
+    },
+    {
+      "number": 11,
+      "section": 2,
+      "book_number": 10,
+      "name_zh": "弓步下劈",
+      "name_pinyin": "Gōngbù xiàpī",
+      "name_en": "Gongbu, Low Chop",
+      "name_id": "Gongbu, Bacokan Rendah",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Straight Sword, p. 377, 图 C-276",
+      "start_sec": 58.0,
+      "end_sec": 61.0
+    },
+    {
+      "number": 12,
+      "section": 2,
+      "book_number": 11,
+      "name_zh": "带剑前点",
+      "name_pinyin": "Dàijiàn qiándiǎn",
+      "name_en": "Draw the Sword, Peck Forward",
+      "name_id": "Tarik Pedang, Patuk ke Depan",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Straight Sword, p. 377–378, 图 C-277 to C-278",
+      "start_sec": 61.0,
+      "end_sec": 66.0
+    },
+    {
+      "number": 13,
+      "section": 2,
+      "book_number": 12,
+      "name_zh": "提膝下截",
+      "name_pinyin": "Tíxī xiàjié",
+      "name_en": "Knee Lift, Low Cut",
+      "name_id": "Angkat Lutut, Potongan Bawah",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Straight Sword, p. 379–380, 图 C-279 to C-280",
+      "start_sec": 66.0,
+      "end_sec": 71.0
+    },
+    {
+      "number": 14,
+      "section": 2,
+      "book_number": 13,
+      "name_zh": "提膝直刺",
+      "name_pinyin": "Tíxī zhícì",
+      "name_en": "Knee Lift, Straight Thrust",
+      "name_id": "Angkat Lutut, Tusukan Lurus",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Straight Sword, p. 380–381, 图 C-281 to C-282",
+      "start_sec": 71.0,
+      "end_sec": 76.0
+    },
+    {
+      "number": 15,
+      "section": 2,
+      "book_number": 14,
+      "name_zh": "回身平崩",
+      "name_pinyin": "Huíshēn píngbēng",
+      "name_en": "Turn Back, Level Snap",
+      "name_id": "Berbalik, Sentakan Datar",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Straight Sword, p. 381–382, 图 C-283 to C-284",
+      "start_sec": 76.0,
+      "end_sec": 81.0
+    },
+    {
+      "number": 16,
+      "section": 2,
+      "book_number": 15,
+      "name_zh": "歇步下劈",
+      "name_pinyin": "Xiēbù xiàpī",
+      "name_en": "Xiebu, Low Chop",
+      "name_id": "Xiebu, Bacokan Rendah",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Straight Sword, p. 383, 图 C-285",
+      "start_sec": 81.0,
+      "end_sec": 84.0
+    },
+    {
+      "number": 17,
+      "section": 2,
+      "book_number": 16,
+      "name_zh": "提膝下点",
+      "name_pinyin": "Tíxī xiàdiǎn",
+      "name_en": "Knee Lift, Low Peck",
+      "name_id": "Angkat Lutut, Patukan Rendah",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Straight Sword, p. 383–384, 图 C-286 to C-287",
+      "start_sec": 84.0,
+      "end_sec": 89.0
+    },
+    {
+      "number": 18,
+      "section": 3,
+      "book_number": 17,
+      "name_zh": "并步直刺",
+      "name_pinyin": "Bìngbù zhícì",
+      "name_en": "Bingbu, Straight Thrust",
+      "name_id": "Bingbu, Tusukan Lurus",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Straight Sword, p. 385, 图 C-288 to C-289",
+      "start_sec": 89.0,
+      "end_sec": 94.0
+    },
+    {
+      "number": 19,
+      "section": 3,
+      "book_number": 18,
+      "name_zh": "弓步上挑",
+      "name_pinyin": "Gōngbù shàngtiǎo",
+      "name_en": "Gongbu, Upward Flick",
+      "name_id": "Gongbu, Cungkilan ke Atas",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Straight Sword, p. 386, 图 C-290",
+      "start_sec": 94.0,
+      "end_sec": 97.0
+    },
+    {
+      "number": 20,
+      "section": 3,
+      "book_number": 19,
+      "name_zh": "歇步下劈",
+      "name_pinyin": "Xiēbù xiàpī",
+      "name_en": "Xiebu, Low Chop",
+      "name_id": "Xiebu, Bacokan Rendah",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Straight Sword, p. 386, 图 C-291",
+      "start_sec": 97.0,
+      "end_sec": 100.0
+    },
+    {
+      "number": 21,
+      "section": 3,
+      "book_number": 20,
+      "name_zh": "右截腕",
+      "name_pinyin": "Yòu jiéwàn",
+      "name_en": "Cut at the Wrist, Right",
+      "name_id": "Potong Pergelangan, Kanan",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Straight Sword, p. 387, 图 C-292",
+      "start_sec": 100.0,
+      "end_sec": 103.0
+    },
+    {
+      "number": 22,
+      "section": 3,
+      "book_number": 21,
+      "name_zh": "左截腕",
+      "name_pinyin": "Zuǒ jiéwàn",
+      "name_en": "Cut at the Wrist, Left",
+      "name_id": "Potong Pergelangan, Kiri",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Straight Sword, p. 387–388, 图 C-293",
+      "start_sec": 103.0,
+      "end_sec": 106.0
+    },
+    {
+      "number": 23,
+      "section": 3,
+      "book_number": 22,
+      "name_zh": "跃步上挑",
+      "name_pinyin": "Yuèbù shàngtiǎo",
+      "name_en": "Leap, Upward Flick",
+      "name_id": "Lompat, Cungkilan ke Atas",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Straight Sword, p. 388, 图 C-294 to C-295",
+      "start_sec": 106.0,
+      "end_sec": 111.0
+    },
+    {
+      "number": 24,
+      "section": 3,
+      "book_number": 23,
+      "name_zh": "仆步下压",
+      "name_pinyin": "Pūbù xiàyā",
+      "name_en": "Pubu, Press Down",
+      "name_id": "Pubu, Tekan ke Bawah",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Straight Sword, p. 389–390, 图 C-296 to C-297",
+      "start_sec": 111.0,
+      "end_sec": 116.0
+    },
+    {
+      "number": 25,
+      "section": 3,
+      "book_number": 24,
+      "name_zh": "提膝直刺",
+      "name_pinyin": "Tíxī zhícì",
+      "name_en": "Knee Lift, Straight Thrust",
+      "name_id": "Angkat Lutut, Tusukan Lurus",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Straight Sword, p. 390, 图 C-298",
+      "start_sec": 116.0,
+      "end_sec": 119.0
+    },
+    {
+      "number": 26,
+      "section": 4,
+      "book_number": 25,
+      "name_zh": "弓步平劈",
+      "name_pinyin": "Gōngbù píngpī",
+      "name_en": "Gongbu, Horizontal Chop",
+      "name_id": "Gongbu, Bacokan Mendatar",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Straight Sword, p. 391, 图 C-299",
+      "start_sec": 119.0,
+      "end_sec": 122.0
+    },
+    {
+      "number": 27,
+      "section": 4,
+      "book_number": 26,
+      "name_zh": "回身后撩",
+      "name_pinyin": "Huíshēn hòuliāo",
+      "name_en": "Turn Back, Upward Slice Behind",
+      "name_id": "Berbalik, Sabetan ke Atas di Belakang",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Straight Sword, p. 392, 图 C-300",
+      "start_sec": 122.0,
+      "end_sec": 125.0
+    },
+    {
+      "number": 28,
+      "section": 4,
+      "book_number": 27,
+      "name_zh": "歇步上崩",
+      "name_pinyin": "Xiēbù shàngbēng",
+      "name_en": "Xiebu, Snap the Sword Up",
+      "name_id": "Xiebu, Sentak Pedang ke Atas",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Straight Sword, p. 393, 图 C-301 to C-302",
+      "start_sec": 125.0,
+      "end_sec": 130.0
+    },
+    {
+      "number": 29,
+      "section": 4,
+      "book_number": 28,
+      "name_zh": "弓步斜削",
+      "name_pinyin": "Gōngbù xiéxiāo",
+      "name_en": "Gongbu, Diagonal Slice",
+      "name_id": "Gongbu, Irisan Serong",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Straight Sword, p. 394, 图 C-303 to C-304",
+      "start_sec": 130.0,
+      "end_sec": 135.0
+    },
+    {
+      "number": 30,
+      "section": 4,
+      "book_number": 29,
+      "name_zh": "进步左撩",
+      "name_pinyin": "Jìnbù zuǒliāo",
+      "name_en": "Step Forward, Upward Slice Left",
+      "name_id": "Maju, Sabetan ke Atas Kiri",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Straight Sword, p. 395, 图 C-305 to C-306",
+      "start_sec": 135.0,
+      "end_sec": 140.0
+    },
+    {
+      "number": 31,
+      "section": 4,
+      "book_number": 30,
+      "name_zh": "进步右撩",
+      "name_pinyin": "Jìnbù yòuliāo",
+      "name_en": "Step Forward, Upward Slice Right",
+      "name_id": "Maju, Sabetan ke Atas Kanan",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Straight Sword, p. 397, 图 C-307 to C-308",
+      "start_sec": 140.0,
+      "end_sec": 145.0
+    },
+    {
+      "number": 32,
+      "section": 4,
+      "book_number": 31,
+      "name_zh": "坐盘反撩",
+      "name_pinyin": "Zuòpán fǎnliāo",
+      "name_en": "Zuopan, Backhand Upward Slice",
+      "name_id": "Zuopan, Sabetan Terbalik ke Atas",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Straight Sword, p. 398, 图 C-309",
+      "start_sec": 145.0,
+      "end_sec": 148.0
+    },
+    {
+      "number": 33,
+      "section": 4,
+      "book_number": 32,
+      "name_zh": "转身云剑",
+      "name_pinyin": "Zhuǎnshēn yúnjiàn",
+      "name_en": "Turn, Cloud the Sword",
+      "name_id": "Berbalik, Pedang Berputar di Atas Kepala",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Straight Sword, p. 399–400, 图 C-310 to C-311",
+      "start_sec": 148.0,
+      "end_sec": 153.0
+    },
+    {
+      "number": 34,
+      "section": 99,
+      "book_number": null,
+      "name_zh": "收势",
+      "name_pinyin": "Shōushì",
+      "name_en": "Closing Form",
+      "name_id": "Sikap Penutup",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Straight Sword, p. 400–401, 图 C-312 to C-313",
+      "start_sec": 153.0,
+      "end_sec": 158.0
+    }
+  ]
+}

@@ -38,7 +38,7 @@
       <% elsif @revision.pending? %>
         <p class="muted"><%= t("reviews.own") %></p>
       <% end %>
-      <%= link_to t("reviews.show.open_movement"), routine_path(movement.routine, m: movement.number), class: "btn" %>
+      <%= link_to t("reviews.show.open_movement"), routine_path(movement.routine.collection, movement.routine, m: movement.number), class: "btn" %>
     </aside>
   </div>
 </main>

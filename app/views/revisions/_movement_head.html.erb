@@ -1,7 +1,8 @@
 <p class="breadcrumb">
   <%= link_to t("layout.library"), root_path %> /
-  <%= link_to @routine.name_zh, routine_path(@routine) %> /
-  <%= link_to "#{@movement.number} #{@movement.name_zh}", routine_path(@routine, m: @movement.number) %>
+  <%= link_to @routine.collection.name_zh, library_path(@routine.collection) %> /
+  <%= link_to @routine.name_zh, routine_path(@routine.collection, @routine) %> /
+  <%= link_to "#{@movement.number} #{@movement.name_zh}", routine_path(@routine.collection, @routine, m: @movement.number) %>
 </p>
 <div class="routine-head">
   <div class="routine-head__title">

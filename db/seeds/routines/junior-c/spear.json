@@ -1,0 +1,737 @@
+{
+  "routine": {
+    "slug": "spear",
+    "style": "chang",
+    "name_zh": "初级枪术",
+    "name_pinyin": "Chūjí qiāngshù",
+    "name_en": "Elementary Spear",
+    "name_id": "Tombak Dasar",
+    "card_zh": "枪",
+    "position": 14,
+    "reference_page": 633,
+    "reference_figure": "E",
+    "status": "awaiting"
+  },
+  "movements": [
+    {
+      "number": 1,
+      "section": 0,
+      "book_number": null,
+      "name_zh": "起势",
+      "name_pinyin": "Qǐshì",
+      "name_en": "Commencing Form",
+      "name_id": "Sikap Pembuka",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Spear, p. 634–635, 图 E-213 to E-217",
+      "start_sec": 0.0,
+      "end_sec": 12.5
+    },
+    {
+      "number": 2,
+      "section": 1,
+      "book_number": 1,
+      "name_zh": "插步拦、拿中平扎枪",
+      "name_pinyin": "Chābù lán, ná zhōngpíng zhāqiāng",
+      "name_en": "Chabu, Parry, Grab and Level Thrust",
+      "name_id": "Chabu, Tangkis, Tekan dan Tusukan Datar",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Spear, p. 636–637, 图 E-218 to E-221",
+      "start_sec": 12.5,
+      "end_sec": 22.5
+    },
+    {
+      "number": 3,
+      "section": 1,
+      "book_number": 2,
+      "name_zh": "跳步拦、拿中平扎枪",
+      "name_pinyin": "Tiàobù lán, ná zhōngpíng zhāqiāng",
+      "name_en": "Tiaobu, Parry, Grab and Level Thrust",
+      "name_id": "Tiaobu, Tangkis, Tekan dan Tusukan Datar",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Spear, p. 638–639, 图 E-222 to E-225",
+      "start_sec": 22.5,
+      "end_sec": 32.5
+    },
+    {
+      "number": 4,
+      "section": 1,
+      "book_number": 3,
+      "name_zh": "绕上步拦、拿中平扎枪",
+      "name_pinyin": "Rào shàngbù lán, ná zhōngpíng zhāqiāng",
+      "name_en": "Circling Shangbu, Parry, Grab and Level Thrust",
+      "name_id": "Shangbu Memutar, Tangkis, Tekan dan Tusukan Datar",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Spear, p. 640–641, 图 E-226 to E-229",
+      "start_sec": 32.5,
+      "end_sec": 42.5
+    },
+    {
+      "number": 5,
+      "section": 1,
+      "book_number": 4,
+      "name_zh": "插步拦、拿中平扎枪",
+      "name_pinyin": "Chābù lán, ná zhōngpíng zhāqiāng",
+      "name_en": "Chabu, Parry, Grab and Level Thrust",
+      "name_id": "Chabu, Tangkis, Tekan dan Tusukan Datar",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Spear, p. 642–643, 图 E-230 to E-233",
+      "start_sec": 42.5,
+      "end_sec": 52.5
+    },
+    {
+      "number": 6,
+      "section": 2,
+      "book_number": 5,
+      "name_zh": "转身弓步中平枪",
+      "name_pinyin": "Zhuǎnshēn gōngbù zhōngpíngqiāng",
+      "name_en": "Turn, Gongbu Level Thrust",
+      "name_id": "Berbalik, Gongbu Tusukan Datar",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Spear, p. 644, 图 E-234 to E-235",
+      "start_sec": 52.5,
+      "end_sec": 57.5
+    },
+    {
+      "number": 7,
+      "section": 2,
+      "book_number": 6,
+      "name_zh": "上步弓步推枪",
+      "name_pinyin": "Shàngbù gōngbù tuīqiāng",
+      "name_en": "Shangbu, Gongbu Push the Spear",
+      "name_id": "Shangbu, Gongbu Dorong Tombak",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Spear, p. 645–646, 图 E-236 to E-239",
+      "start_sec": 57.5,
+      "end_sec": 67.5
+    },
+    {
+      "number": 8,
+      "section": 2,
+      "book_number": 7,
+      "name_zh": "仆步低平枪",
+      "name_pinyin": "Pūbù dīpíngqiāng",
+      "name_en": "Pubu, Low Level Thrust",
+      "name_id": "Pubu, Tusukan Datar Rendah",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Spear, p. 647–648, 图 E-240",
+      "start_sec": 67.5,
+      "end_sec": 70.5
+    },
+    {
+      "number": 9,
+      "section": 2,
+      "book_number": 8,
+      "name_zh": "提膝抱枪",
+      "name_pinyin": "Tíxī bàoqiāng",
+      "name_en": "Knee Lift, Hold the Spear",
+      "name_id": "Angkat Lutut, Memeluk Tombak",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Spear, p. 648–649, 图 E-241 to E-243",
+      "start_sec": 70.5,
+      "end_sec": 78.0
+    },
+    {
+      "number": 10,
+      "section": 2,
+      "book_number": 9,
+      "name_zh": "提膝架枪",
+      "name_pinyin": "Tíxī jiàqiāng",
+      "name_en": "Knee Lift, Block Up",
+      "name_id": "Angkat Lutut, Tangkis ke Atas",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Spear, p. 650–651, 图 E-244 to E-246",
+      "start_sec": 78.0,
+      "end_sec": 85.5
+    },
+    {
+      "number": 11,
+      "section": 2,
+      "book_number": 10,
+      "name_zh": "弓步拿、扎枪",
+      "name_pinyin": "Gōngbù ná, zhāqiāng",
+      "name_en": "Gongbu, Grab and Thrust",
+      "name_id": "Gongbu, Tekan dan Tusuk",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Spear, p. 651–652, 图 E-247 to E-248",
+      "start_sec": 85.5,
+      "end_sec": 90.5
+    },
+    {
+      "number": 12,
+      "section": 2,
+      "book_number": 11,
+      "name_zh": "马步盖把枪",
+      "name_pinyin": "Mǎbù gàibǎqiāng",
+      "name_en": "Mabu, Cover Down with the Butt",
+      "name_id": "Mabu, Tutup dengan Pangkal",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Spear, p. 652–653, 图 E-249 to E-251",
+      "start_sec": 90.5,
+      "end_sec": 98.0
+    },
+    {
+      "number": 13,
+      "section": 2,
+      "book_number": 12,
+      "name_zh": "舞花拿、扎枪",
+      "name_pinyin": "Wǔhuā ná, zhāqiāng",
+      "name_en": "Spin, Grab and Thrust",
+      "name_id": "Putaran, Tekan dan Tusuk",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Spear, p. 654–655, 图 E-252 to E-256",
+      "start_sec": 98.0,
+      "end_sec": 110.5
+    },
+    {
+      "number": 14,
+      "section": 3,
+      "book_number": 13,
+      "name_zh": "上步劈、扎枪",
+      "name_pinyin": "Shàngbù pī, zhāqiāng",
+      "name_en": "Shangbu, Chop and Thrust",
+      "name_id": "Shangbu, Bacok dan Tusuk",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Spear, p. 656–657, 图 E-257 to E-260",
+      "start_sec": 110.5,
+      "end_sec": 120.5
+    },
+    {
+      "number": 15,
+      "section": 3,
+      "book_number": 14,
+      "name_zh": "挑把转身拿、扎枪",
+      "name_pinyin": "Tiǎobǎ zhuǎnshēn ná, zhāqiāng",
+      "name_en": "Flick Up the Butt, Turn, Grab and Thrust",
+      "name_id": "Cungkil Pangkal, Berbalik, Tekan dan Tusuk",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Spear, p. 658–659, 图 E-261 to E-264",
+      "start_sec": 120.5,
+      "end_sec": 130.5
+    },
+    {
+      "number": 16,
+      "section": 3,
+      "book_number": 15,
+      "name_zh": "横裆步劈枪",
+      "name_pinyin": "Héngdāngbù pīqiāng",
+      "name_en": "Hengdangbu, Chop with the Spear",
+      "name_id": "Hengdangbu, Bacok dengan Tombak",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Spear, p. 660–661, 图 E-265 to E-266",
+      "start_sec": 130.5,
+      "end_sec": 135.5
+    },
+    {
+      "number": 17,
+      "section": 3,
+      "book_number": 16,
+      "name_zh": "虚步下扎枪",
+      "name_pinyin": "Xūbù xià zhāqiāng",
+      "name_en": "Xubu, Low Thrust",
+      "name_id": "Xubu, Tusukan Rendah",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Spear, p. 661, 图 E-267 to E-269",
+      "start_sec": 135.5,
+      "end_sec": 143.0
+    },
+    {
+      "number": 18,
+      "section": 3,
+      "book_number": 17,
+      "name_zh": "歇步拿枪",
+      "name_pinyin": "Xiēbù náqiāng",
+      "name_en": "Xiebu, Grab the Spear",
+      "name_id": "Xiebu, Tekan Tombak",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Spear, p. 663, 图 E-270 to E-271",
+      "start_sec": 143.0,
+      "end_sec": 148.0
+    },
+    {
+      "number": 19,
+      "section": 3,
+      "book_number": 18,
+      "name_zh": "马步单平枪",
+      "name_pinyin": "Mǎbù dānpíngqiāng",
+      "name_en": "Mabu, One-Hand Level Thrust",
+      "name_id": "Mabu, Tusukan Datar Satu Tangan",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Spear, p. 664, 图 E-272",
+      "start_sec": 148.0,
+      "end_sec": 151.0
+    },
+    {
+      "number": 20,
+      "section": 3,
+      "book_number": 19,
+      "name_zh": "插步拦、拿中平扎枪",
+      "name_pinyin": "Chābù lán, ná zhōngpíng zhāqiāng",
+      "name_en": "Chabu, Parry, Grab and Level Thrust",
+      "name_id": "Chabu, Tangkis, Tekan dan Tusukan Datar",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Spear, p. 665, 图 E-273 to E-276",
+      "start_sec": 151.0,
+      "end_sec": 161.0
+    },
+    {
+      "number": 21,
+      "section": 3,
+      "book_number": 20,
+      "name_zh": "弓步拉枪",
+      "name_pinyin": "Gōngbù lāqiāng",
+      "name_en": "Gongbu, Pull the Spear",
+      "name_id": "Gongbu, Tarik Tombak",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Spear, p. 667, 图 E-277",
+      "start_sec": 161.0,
+      "end_sec": 164.0
+    },
+    {
+      "number": 22,
+      "section": 4,
+      "book_number": 21,
+      "name_zh": "转身中平枪",
+      "name_pinyin": "Zhuǎnshēn zhōngpíngqiāng",
+      "name_en": "Turn, Level Thrust",
+      "name_id": "Berbalik, Tusukan Datar",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Spear, p. 667–668, 图 E-278 to E-281",
+      "start_sec": 164.0,
+      "end_sec": 174.0
+    },
+    {
+      "number": 23,
+      "section": 4,
+      "book_number": 22,
+      "name_zh": "转身拉枪",
+      "name_pinyin": "Zhuǎnshēn lāqiāng",
+      "name_en": "Turn, Pull the Spear",
+      "name_id": "Berbalik, Tarik Tombak",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Spear, p. 669, 图 E-282",
+      "start_sec": 174.0,
+      "end_sec": 177.0
+    },
+    {
+      "number": 24,
+      "section": 4,
+      "book_number": 23,
+      "name_zh": "插步拨枪",
+      "name_pinyin": "Chābù bōqiāng",
+      "name_en": "Chabu, Deflect with the Spear",
+      "name_id": "Chabu, Tepis dengan Tombak",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Spear, p. 670–671, 图 E-283 to E-284",
+      "start_sec": 177.0,
+      "end_sec": 182.0
+    },
+    {
+      "number": 25,
+      "section": 4,
+      "book_number": 24,
+      "name_zh": "并步下扎枪",
+      "name_pinyin": "Bìngbù xià zhāqiāng",
+      "name_en": "Bingbu, Low Thrust",
+      "name_id": "Bingbu, Tusukan Rendah",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Spear, p. 671, 图 E-285 to E-286",
+      "start_sec": 182.0,
+      "end_sec": 187.0
+    },
+    {
+      "number": 26,
+      "section": 4,
+      "book_number": 25,
+      "name_zh": "跳步中平枪",
+      "name_pinyin": "Tiàobù zhōngpíngqiāng",
+      "name_en": "Tiaobu, Level Thrust",
+      "name_id": "Tiaobu, Tusukan Datar",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Spear, p. 672, 图 E-287 to E-288",
+      "start_sec": 187.0,
+      "end_sec": 192.0
+    },
+    {
+      "number": 27,
+      "section": 4,
+      "book_number": 26,
+      "name_zh": "拗步盖把枪",
+      "name_pinyin": "Àobù gàibǎqiāng",
+      "name_en": "Aobu, Cover Down with the Butt",
+      "name_id": "Aobu, Tutup dengan Pangkal",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Spear, p. 673–674, 图 E-289 to E-290",
+      "start_sec": 192.0,
+      "end_sec": 197.0
+    },
+    {
+      "number": 28,
+      "section": 4,
+      "book_number": 27,
+      "name_zh": "仆步劈枪、弓步中平枪",
+      "name_pinyin": "Pūbù pīqiāng, gōngbù zhōngpíngqiāng",
+      "name_en": "Pubu Chop, Gongbu Level Thrust",
+      "name_id": "Pubu Bacok, Gongbu Tusukan Datar",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Spear, p. 675–676, 图 E-291 to E-294",
+      "start_sec": 197.0,
+      "end_sec": 207.0
+    },
+    {
+      "number": 29,
+      "section": 4,
+      "book_number": 28,
+      "name_zh": "转身弓步中平枪",
+      "name_pinyin": "Zhuǎnshēn gōngbù zhōngpíngqiāng",
+      "name_en": "Turn, Gongbu Level Thrust",
+      "name_id": "Berbalik, Gongbu Tusukan Datar",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Spear, p. 677, 图 E-295 to E-298",
+      "start_sec": 207.0,
+      "end_sec": 217.0
+    },
+    {
+      "number": 30,
+      "section": 99,
+      "book_number": null,
+      "name_zh": "收势",
+      "name_pinyin": "Shōushì",
+      "name_en": "Closing Form",
+      "name_id": "Sikap Penutup",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Spear, p. 679–680, 图 E-299 to E-303",
+      "start_sec": 217.0,
+      "end_sec": 229.5
+    }
+  ]
+}

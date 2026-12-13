@@ -1,0 +1,929 @@
+{
+  "routine": {
+    "slug": "changquan",
+    "style": "chang",
+    "name_zh": "初级长拳",
+    "name_pinyin": "Chūjí chángquán",
+    "name_en": "Elementary Northern Fist",
+    "name_id": "Tinju Utara Dasar",
+    "card_zh": "长",
+    "position": 10,
+    "reference_page": 78,
+    "reference_figure": "A",
+    "status": "awaiting"
+  },
+  "movements": [
+    {
+      "number": 1,
+      "section": 0,
+      "book_number": 1,
+      "name_zh": "并步站立",
+      "name_pinyin": "Bìngbù zhànlì",
+      "name_en": "Bingbu, Stand Upright",
+      "name_id": "Bingbu, Berdiri Tegak",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Northern Fist, p. 79, 图 A-192",
+      "start_sec": 0.0,
+      "end_sec": 3.0
+    },
+    {
+      "number": 2,
+      "section": 0,
+      "book_number": 2,
+      "name_zh": "虚步亮掌",
+      "name_pinyin": "Xūbù liàngzhǎng",
+      "name_en": "Xubu, Flash Palm",
+      "name_id": "Xubu, Telapak Kilat",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Northern Fist, p. 79–80, 图 A-193 to A-195",
+      "start_sec": 3.0,
+      "end_sec": 10.5
+    },
+    {
+      "number": 3,
+      "section": 0,
+      "book_number": 3,
+      "name_zh": "并步对拳",
+      "name_pinyin": "Bìngbù duìquán",
+      "name_en": "Bingbu, Fists Face to Face",
+      "name_id": "Bingbu, Kepalan Berhadapan",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Northern Fist, p. 80–81, 图 A-196 to A-199",
+      "start_sec": 10.5,
+      "end_sec": 20.5
+    },
+    {
+      "number": 4,
+      "section": 1,
+      "book_number": 1,
+      "name_zh": "弓步冲拳",
+      "name_pinyin": "Gōngbù chōngquán",
+      "name_en": "Gongbu, Punch",
+      "name_id": "Gongbu, Pukulan Lurus",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Northern Fist, p. 82, 图 A-200 to A-201",
+      "start_sec": 20.5,
+      "end_sec": 25.5
+    },
+    {
+      "number": 5,
+      "section": 1,
+      "book_number": 2,
+      "name_zh": "弹腿冲拳",
+      "name_pinyin": "Tántuǐ chōngquán",
+      "name_en": "Snap Kick, Punch",
+      "name_id": "Tendangan Lenting, Pukulan Lurus",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Northern Fist, p. 83, 图 A-202",
+      "start_sec": 25.5,
+      "end_sec": 28.5
+    },
+    {
+      "number": 6,
+      "section": 1,
+      "book_number": 3,
+      "name_zh": "马步冲拳",
+      "name_pinyin": "Mǎbù chōngquán",
+      "name_en": "Mabu, Punch",
+      "name_id": "Mabu, Pukulan Lurus",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Northern Fist, p. 83, 图 A-203",
+      "start_sec": 28.5,
+      "end_sec": 31.5
+    },
+    {
+      "number": 7,
+      "section": 1,
+      "book_number": 4,
+      "name_zh": "弓步冲拳",
+      "name_pinyin": "Gōngbù chōngquán",
+      "name_en": "Gongbu, Punch",
+      "name_id": "Gongbu, Pukulan Lurus",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Northern Fist, p. 84, 图 A-204 to A-205",
+      "start_sec": 31.5,
+      "end_sec": 36.5
+    },
+    {
+      "number": 8,
+      "section": 1,
+      "book_number": 5,
+      "name_zh": "弹腿冲拳",
+      "name_pinyin": "Tántuǐ chōngquán",
+      "name_en": "Snap Kick, Punch",
+      "name_id": "Tendangan Lenting, Pukulan Lurus",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Northern Fist, p. 85, 图 A-206",
+      "start_sec": 36.5,
+      "end_sec": 39.5
+    },
+    {
+      "number": 9,
+      "section": 1,
+      "book_number": 6,
+      "name_zh": "大跃步前穿",
+      "name_pinyin": "Dàyuèbù qiánchuān",
+      "name_en": "Big Leap Forward",
+      "name_id": "Lompatan Jauh ke Depan",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Northern Fist, p. 85, 图 A-207 to A-210",
+      "start_sec": 39.5,
+      "end_sec": 49.5
+    },
+    {
+      "number": 10,
+      "section": 1,
+      "book_number": 7,
+      "name_zh": "弓步击掌",
+      "name_pinyin": "Gōngbù jīzhǎng",
+      "name_en": "Gongbu, Palm Strike",
+      "name_id": "Gongbu, Pukulan Telapak",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Northern Fist, p. 87, 图 A-211",
+      "start_sec": 49.5,
+      "end_sec": 52.5
+    },
+    {
+      "number": 11,
+      "section": 1,
+      "book_number": 8,
+      "name_zh": "马步架掌",
+      "name_pinyin": "Mǎbù jiàzhǎng",
+      "name_en": "Mabu, Blocking Palm",
+      "name_id": "Mabu, Telapak Menangkis",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Northern Fist, p. 87, 图 A-212 to A-213",
+      "start_sec": 52.5,
+      "end_sec": 57.5
+    },
+    {
+      "number": 12,
+      "section": 2,
+      "book_number": 9,
+      "name_zh": "虚步栽拳",
+      "name_pinyin": "Xūbù zāiquán",
+      "name_en": "Xubu, Planted Fist",
+      "name_id": "Xubu, Kepalan Tancap",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Northern Fist, p. 88, 图 A-214 to A-215",
+      "start_sec": 57.5,
+      "end_sec": 62.5
+    },
+    {
+      "number": 13,
+      "section": 2,
+      "book_number": 10,
+      "name_zh": "提膝穿掌",
+      "name_pinyin": "Tíxī chuānzhǎng",
+      "name_en": "Knee Lift, Thread Palm",
+      "name_id": "Angkat Lutut, Tusuk Telapak",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Northern Fist, p. 89, 图 A-216 to A-217",
+      "start_sec": 62.5,
+      "end_sec": 67.5
+    },
+    {
+      "number": 14,
+      "section": 2,
+      "book_number": 11,
+      "name_zh": "仆步穿掌",
+      "name_pinyin": "Pūbù chuānzhǎng",
+      "name_en": "Pubu, Thread Palm",
+      "name_id": "Pubu, Tusuk Telapak",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Northern Fist, p. 90, 图 A-218",
+      "start_sec": 67.5,
+      "end_sec": 70.5
+    },
+    {
+      "number": 15,
+      "section": 2,
+      "book_number": 12,
+      "name_zh": "虚步挑掌",
+      "name_pinyin": "Xūbù tiǎozhǎng",
+      "name_en": "Xubu, Flick Palm Up",
+      "name_id": "Xubu, Cungkil Telapak",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Northern Fist, p. 90, 图 A-219 to A-220",
+      "start_sec": 70.5,
+      "end_sec": 75.5
+    },
+    {
+      "number": 16,
+      "section": 2,
+      "book_number": 13,
+      "name_zh": "马步击掌",
+      "name_pinyin": "Mǎbù jīzhǎng",
+      "name_en": "Mabu, Palm Strike",
+      "name_id": "Mabu, Pukulan Telapak",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Northern Fist, p. 91, 图 A-221 to A-222",
+      "start_sec": 75.5,
+      "end_sec": 80.5
+    },
+    {
+      "number": 17,
+      "section": 2,
+      "book_number": 14,
+      "name_zh": "叉步双摆掌",
+      "name_pinyin": "Chābù shuāng bǎizhǎng",
+      "name_en": "Chabu, Double Swing Palms",
+      "name_id": "Chabu, Ayunan Dua Telapak",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Northern Fist, p. 92, 图 A-223 to A-224",
+      "start_sec": 80.5,
+      "end_sec": 85.5
+    },
+    {
+      "number": 18,
+      "section": 2,
+      "book_number": 15,
+      "name_zh": "弓步击掌",
+      "name_pinyin": "Gōngbù jīzhǎng",
+      "name_en": "Gongbu, Palm Strike",
+      "name_id": "Gongbu, Pukulan Telapak",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Northern Fist, p. 93, 图 A-225 to A-226",
+      "start_sec": 85.5,
+      "end_sec": 90.5
+    },
+    {
+      "number": 19,
+      "section": 2,
+      "book_number": 16,
+      "name_zh": "转身踢腿马步盘肘",
+      "name_pinyin": "Zhuǎnshēn tītuǐ mǎbù pánzhǒu",
+      "name_en": "Turn, Kick, Mabu Coiling Elbow",
+      "name_id": "Berbalik, Tendang, Mabu Siku Melingkar",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Northern Fist, p. 93–95, 图 A-227 to A-231",
+      "start_sec": 90.5,
+      "end_sec": 103.0
+    },
+    {
+      "number": 20,
+      "section": 3,
+      "book_number": 17,
+      "name_zh": "歇步抡砸拳",
+      "name_pinyin": "Xiēbù lūn záquán",
+      "name_en": "Xiebu, Swing and Pound Fist",
+      "name_id": "Xiebu, Putar dan Hantam Kepalan",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Northern Fist, p. 95–96, 图 A-232 to A-234",
+      "start_sec": 103.0,
+      "end_sec": 110.5
+    },
+    {
+      "number": 21,
+      "section": 3,
+      "book_number": 18,
+      "name_zh": "仆步亮掌",
+      "name_pinyin": "Pūbù liàngzhǎng",
+      "name_en": "Pubu, Flash Palm",
+      "name_id": "Pubu, Telapak Kilat",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Northern Fist, p. 97–98, 图 A-235 to A-237",
+      "start_sec": 110.5,
+      "end_sec": 118.0
+    },
+    {
+      "number": 22,
+      "section": 3,
+      "book_number": 19,
+      "name_zh": "弓步劈拳",
+      "name_pinyin": "Gōngbù pīquán",
+      "name_en": "Gongbu, Chop Fist",
+      "name_id": "Gongbu, Bacok Kepalan",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Northern Fist, p. 98–99, 图 A-238 to A-240",
+      "start_sec": 118.0,
+      "end_sec": 125.5
+    },
+    {
+      "number": 23,
+      "section": 3,
+      "book_number": 20,
+      "name_zh": "换跳步弓步冲拳",
+      "name_pinyin": "Huàntiàobù gōngbù chōngquán",
+      "name_en": "Huantiaobu, Gongbu Punch",
+      "name_id": "Huantiaobu, Gongbu Pukulan Lurus",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Northern Fist, p. 99–101, 图 A-241 to A-244",
+      "start_sec": 125.5,
+      "end_sec": 135.5
+    },
+    {
+      "number": 24,
+      "section": 3,
+      "book_number": 21,
+      "name_zh": "马步冲拳",
+      "name_pinyin": "Mǎbù chōngquán",
+      "name_en": "Mabu, Punch",
+      "name_id": "Mabu, Pukulan Lurus",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Northern Fist, p. 101, 图 A-245",
+      "start_sec": 135.5,
+      "end_sec": 138.5
+    },
+    {
+      "number": 25,
+      "section": 3,
+      "book_number": 22,
+      "name_zh": "弓步下冲拳",
+      "name_pinyin": "Gōngbù xià chōngquán",
+      "name_en": "Gongbu, Low Punch",
+      "name_id": "Gongbu, Pukulan Rendah",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Northern Fist, p. 101–102, 图 A-246",
+      "start_sec": 138.5,
+      "end_sec": 141.5
+    },
+    {
+      "number": 26,
+      "section": 3,
+      "book_number": 23,
+      "name_zh": "叉步亮掌侧踹腿",
+      "name_pinyin": "Chābù liàngzhǎng cè chuàituǐ",
+      "name_en": "Chabu, Flash Palm, Side Kick",
+      "name_id": "Chabu, Telapak Kilat, Tendangan Samping",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Northern Fist, p. 102, 图 A-247 to A-249",
+      "start_sec": 141.5,
+      "end_sec": 149.0
+    },
+    {
+      "number": 27,
+      "section": 3,
+      "book_number": 24,
+      "name_zh": "虚步挑拳",
+      "name_pinyin": "Xūbù tiǎoquán",
+      "name_en": "Xubu, Flick Fist Up",
+      "name_id": "Xubu, Cungkil Kepalan",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Northern Fist, p. 102–104, 图 A-250 to A-252",
+      "start_sec": 149.0,
+      "end_sec": 156.5
+    },
+    {
+      "number": 28,
+      "section": 4,
+      "book_number": 25,
+      "name_zh": "弓步顶肘",
+      "name_pinyin": "Gōngbù dǐngzhǒu",
+      "name_en": "Gongbu, Elbow Thrust",
+      "name_id": "Gongbu, Dorongan Siku",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Northern Fist, p. 104–105, 图 A-253 to A-257",
+      "start_sec": 156.5,
+      "end_sec": 169.0
+    },
+    {
+      "number": 29,
+      "section": 4,
+      "book_number": 26,
+      "name_zh": "转身左拍脚",
+      "name_pinyin": "Zhuǎnshēn zuǒ pāijiǎo",
+      "name_en": "Turn, Left Slap Kick",
+      "name_id": "Berbalik, Tepuk Kaki Kiri",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Northern Fist, p. 105–107, 图 A-258 to A-259",
+      "start_sec": 169.0,
+      "end_sec": 174.0
+    },
+    {
+      "number": 30,
+      "section": 4,
+      "book_number": 27,
+      "name_zh": "右拍脚",
+      "name_pinyin": "Yòu pāijiǎo",
+      "name_en": "Right Slap Kick",
+      "name_id": "Tepuk Kaki Kanan",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Northern Fist, p. 107, 图 A-260 to A-261",
+      "start_sec": 174.0,
+      "end_sec": 179.0
+    },
+    {
+      "number": 31,
+      "section": 4,
+      "book_number": 28,
+      "name_zh": "腾空飞脚",
+      "name_pinyin": "Téngkōng fēijiǎo",
+      "name_en": "Flying Front Kick",
+      "name_id": "Tendangan Terbang",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Northern Fist, p. 107–108, 图 A-262 to A-264",
+      "start_sec": 179.0,
+      "end_sec": 186.5
+    },
+    {
+      "number": 32,
+      "section": 4,
+      "book_number": 29,
+      "name_zh": "歇步下冲拳",
+      "name_pinyin": "Xiēbù xià chōngquán",
+      "name_en": "Xiebu, Low Punch",
+      "name_id": "Xiebu, Pukulan Rendah",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Northern Fist, p. 108, 图 A-265 to A-266",
+      "start_sec": 186.5,
+      "end_sec": 191.5
+    },
+    {
+      "number": 33,
+      "section": 4,
+      "book_number": 30,
+      "name_zh": "仆步抡劈拳",
+      "name_pinyin": "Pūbù lūn pīquán",
+      "name_en": "Pubu, Swinging Chop Fist",
+      "name_id": "Pubu, Bacok Kepalan Berputar",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Northern Fist, p. 110, 图 A-267 to A-269",
+      "start_sec": 191.5,
+      "end_sec": 199.0
+    },
+    {
+      "number": 34,
+      "section": 4,
+      "book_number": 31,
+      "name_zh": "提膝挑掌",
+      "name_pinyin": "Tíxī tiǎozhǎng",
+      "name_en": "Knee Lift, Flick Palm Up",
+      "name_id": "Angkat Lutut, Cungkil Telapak",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Northern Fist, p. 110–111, 图 A-270 to A-271",
+      "start_sec": 199.0,
+      "end_sec": 204.0
+    },
+    {
+      "number": 35,
+      "section": 4,
+      "book_number": 32,
+      "name_zh": "提膝劈掌弓步冲拳",
+      "name_pinyin": "Tíxī pīzhǎng gōngbù chōngquán",
+      "name_en": "Knee Lift, Chop Palm, Gongbu Punch",
+      "name_id": "Angkat Lutut, Bacok Telapak, Gongbu Pukulan Lurus",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Northern Fist, p. 111–112, 图 A-272 to A-274",
+      "start_sec": 204.0,
+      "end_sec": 211.5
+    },
+    {
+      "number": 36,
+      "section": 99,
+      "book_number": 1,
+      "name_zh": "虚步亮掌",
+      "name_pinyin": "Xūbù liàngzhǎng",
+      "name_en": "Xubu, Flash Palm",
+      "name_id": "Xubu, Telapak Kilat",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Northern Fist, p. 112–113, 图 A-275 to A-277",
+      "start_sec": 211.5,
+      "end_sec": 219.0
+    },
+    {
+      "number": 37,
+      "section": 99,
+      "book_number": 2,
+      "name_zh": "并步对拳",
+      "name_pinyin": "Bìngbù duìquán",
+      "name_en": "Bingbu, Fists Face to Face",
+      "name_id": "Bingbu, Kepalan Berhadapan",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Northern Fist, p. 113–115, 图 A-278 to A-280",
+      "start_sec": 219.0,
+      "end_sec": 226.5
+    },
+    {
+      "number": 38,
+      "section": 99,
+      "book_number": 3,
+      "name_zh": "并步站立",
+      "name_pinyin": "Bìngbù zhànlì",
+      "name_en": "Bingbu, Stand Upright",
+      "name_id": "Bingbu, Berdiri Tegak",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Northern Fist, p. 115, 图 A-281",
+      "start_sec": 226.5,
+      "end_sec": 229.5
+    }
+  ]
+}

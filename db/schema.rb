@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2026_10_28_050000) do
+ActiveRecord::Schema[8.1].define(version: 2026_12_14_010000) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "pg_catalog.plpgsql"
 
@@ -40,6 +40,19 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_28_050000) do
     t.bigint "blob_id", null: false
     t.string "variation_digest", null: false
     t.index ["blob_id", "variation_digest"], name: "index_active_storage_variant_records_uniqueness", unique: true
+  end
+
+  create_table "collections", force: :cascade do |t|
+    t.string "slug", null: false
+    t.string "letter", null: false
+    t.string "name_en", null: false
+    t.string "name_id", null: false
+    t.string "source", null: false
+    t.string "ages"
+    t.integer "position", default: 0, null: false
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.index ["slug"], name: "index_collections_on_slug", unique: true
   end
 
   create_table "movements", force: :cascade do |t|
@@ -110,7 +123,8 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_28_050000) do
     t.string "video_title"
     t.string "video_author"
     t.string "video_author_url"
-    t.index ["slug"], name: "index_routines_on_slug", unique: true
+    t.bigint "collection_id", null: false
+    t.index ["collection_id", "slug"], name: "index_routines_on_collection_id_and_slug", unique: true
   end
 
   create_table "sessions", force: :cascade do |t|
@@ -164,5 +178,6 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_28_050000) do
   add_foreign_key "revisions", "revisions", column: "restored_from_id", on_delete: :nullify
   add_foreign_key "revisions", "users", column: "author_id", on_delete: :nullify
   add_foreign_key "revisions", "users", column: "reviewer_id", on_delete: :nullify
+  add_foreign_key "routines", "collections"
   add_foreign_key "sessions", "users"
 end

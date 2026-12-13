@@ -28,3 +28,15 @@ grasp_right:
   end_sec: 18
   end_x: 3.2
   end_y: 5.3
+
+elementary_ready:
+  routine: elementary_changquan
+  number: 1
+  section: 0
+  book_number: 1
+  name_zh: 并步站立
+  name_pinyin: Bìngbù zhànlì
+  name_en: Bingbu, Stand Upright
+  name_id: Bingbu, Berdiri Tegak
+  start_sec: 0
+  end_sec: 3

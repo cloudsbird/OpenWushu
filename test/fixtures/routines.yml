@@ -1,4 +1,5 @@
 taiji:
+  collection: junior_b
   slug: taiji-42
   style: taiji
   name_zh: 四十二式太极拳
@@ -12,6 +13,7 @@ taiji:
   start_y: 4.2
 
 changquan:
+  collection: junior_b
   slug: changquan
   style: chang
   name_zh: 长拳
@@ -22,3 +24,16 @@ changquan:
   position: 10
   reference_page: 1
   reference_figure: A
+
+# Junior C has its own 长拳 under the same slug
+elementary_changquan:
+  collection: junior_c
+  slug: changquan
+  style: chang
+  name_zh: 初级长拳
+  name_pinyin: Chūjí chángquán
+  name_en: Elementary Northern Fist
+  name_id: Tinju Utara Dasar
+  card_zh: 长
+  status: published
+  position: 10

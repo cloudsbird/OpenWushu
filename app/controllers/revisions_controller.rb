@@ -5,7 +5,7 @@ class RevisionsController < ApplicationController
   before_action :set_movement
   before_action :require_contributor, only: %i[new create]
   before_action :require_reviewer, only: :restore
-  rate_limit to: 20, within: 1.hour, only: :create, with: -> { redirect_to new_routine_movement_revision_path(@routine, @movement), alert: t("sessions.rate_limited") }
+  rate_limit to: 20, within: 1.hour, only: :create, with: -> { redirect_to new_routine_movement_revision_path(@routine.collection, @routine, @movement), alert: t("sessions.rate_limited") }
 
   def index
     @revisions = @movement.revisions.published.includes(:author, :reviewer, :restored_from).order(:reviewed_at, :id).to_a
@@ -25,7 +25,7 @@ class RevisionsController < ApplicationController
     if Current.user.can_review?
       @revision.save!
       @revision.publish!(Current.user)
-      redirect_to routine_path(@routine, m: @movement.number), notice: t("revisions.create.published")
+      redirect_to routine_path(@routine.collection, @routine, m: @movement.number), notice: t("revisions.create.published")
     else
       @revision.save!
       reviewers.each { |reviewer| RevisionMailer.submitted(@revision, reviewer).deliver_later }
@@ -44,16 +44,16 @@ class RevisionsController < ApplicationController
     )
     if revision.save
       revision.publish!(Current.user)
-      redirect_to routine_movement_revisions_path(@routine, @movement), notice: t("revisions.restore.done")
+      redirect_to routine_movement_revisions_path(@routine.collection, @routine, @movement), notice: t("revisions.restore.done")
     else
-      redirect_to routine_movement_revisions_path(@routine, @movement), alert: t("revisions.restore.same")
+      redirect_to routine_movement_revisions_path(@routine.collection, @routine, @movement), alert: t("revisions.restore.same")
     end
   end
 
   private
 
   def set_movement
-    @routine = Routine.published.find_by!(slug: params[:routine_id])
+    @routine = Collection.find_by!(slug: params[:collection_id]).routines.published.find_by!(slug: params[:routine_id])
     @movement = @routine.movements.find_by!(number: params[:movement_number])
   end
 

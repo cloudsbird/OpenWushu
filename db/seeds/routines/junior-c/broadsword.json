@@ -1,0 +1,809 @@
+{
+  "routine": {
+    "slug": "broadsword",
+    "style": "chang",
+    "name_zh": "初级刀术",
+    "name_pinyin": "Chūjí dāoshù",
+    "name_en": "Elementary Broadsword",
+    "name_id": "Golok Dasar",
+    "card_zh": "刀",
+    "position": 11,
+    "reference_page": 196,
+    "reference_figure": "B",
+    "status": "awaiting"
+  },
+  "movements": [
+    {
+      "number": 1,
+      "section": 0,
+      "book_number": null,
+      "name_zh": "起势",
+      "name_pinyin": "Qǐshì",
+      "name_en": "Commencing Form",
+      "name_id": "Sikap Pembuka",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Broadsword, p. 197–199, 图 B-166 to B-173",
+      "start_sec": 0.0,
+      "end_sec": 20.0
+    },
+    {
+      "number": 2,
+      "section": 1,
+      "book_number": 1,
+      "name_zh": "弓步缠头",
+      "name_pinyin": "Gōngbù chántóu",
+      "name_en": "Gongbu, Wrap Around the Head",
+      "name_id": "Gongbu, Belit Kepala",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Broadsword, p. 200, 图 B-174 to B-175",
+      "start_sec": 20.0,
+      "end_sec": 25.0
+    },
+    {
+      "number": 3,
+      "section": 1,
+      "book_number": 2,
+      "name_zh": "虚步藏刀",
+      "name_pinyin": "Xūbù cángdāo",
+      "name_en": "Xubu, Hide the Sword",
+      "name_id": "Xubu, Sembunyikan Golok",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Broadsword, p. 201, 图 B-176 to B-179",
+      "start_sec": 25.0,
+      "end_sec": 35.0
+    },
+    {
+      "number": 4,
+      "section": 1,
+      "book_number": 3,
+      "name_zh": "弓步前刺",
+      "name_pinyin": "Gōngbù qiáncì",
+      "name_en": "Gongbu, Forward Thrust",
+      "name_id": "Gongbu, Tusukan ke Depan",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Broadsword, p. 203, 图 B-180",
+      "start_sec": 35.0,
+      "end_sec": 38.0
+    },
+    {
+      "number": 5,
+      "section": 1,
+      "book_number": 4,
+      "name_zh": "并步上挑",
+      "name_pinyin": "Bìngbù shàngtiǎo",
+      "name_en": "Bingbu, Upward Flick",
+      "name_id": "Bingbu, Cungkilan ke Atas",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Broadsword, p. 204, 图 B-181",
+      "start_sec": 38.0,
+      "end_sec": 41.0
+    },
+    {
+      "number": 6,
+      "section": 1,
+      "book_number": 5,
+      "name_zh": "左抡劈",
+      "name_pinyin": "Zuǒ lūnpī",
+      "name_en": "Swinging Chop Left",
+      "name_id": "Bacokan Berputar Kiri",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Broadsword, p. 204–205, 图 B-182 to B-185",
+      "start_sec": 41.0,
+      "end_sec": 51.0
+    },
+    {
+      "number": 7,
+      "section": 1,
+      "book_number": 6,
+      "name_zh": "右抡劈",
+      "name_pinyin": "Yòu lūnpī",
+      "name_en": "Swinging Chop Right",
+      "name_id": "Bacokan Berputar Kanan",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Broadsword, p. 206–207, 图 B-186 to B-189",
+      "start_sec": 51.0,
+      "end_sec": 61.0
+    },
+    {
+      "number": 8,
+      "section": 1,
+      "book_number": 7,
+      "name_zh": "弓步撩刀",
+      "name_pinyin": "Gōngbù liāodāo",
+      "name_en": "Gongbu, Upward Slice",
+      "name_id": "Gongbu, Sabetan ke Atas",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Broadsword, p. 207–209, 图 B-190 to B-192",
+      "start_sec": 61.0,
+      "end_sec": 68.5
+    },
+    {
+      "number": 9,
+      "section": 1,
+      "book_number": 8,
+      "name_zh": "弓步藏刀",
+      "name_pinyin": "Gōngbù cángdāo",
+      "name_en": "Gongbu, Hide the Sword",
+      "name_id": "Gongbu, Sembunyikan Golok",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Broadsword, p. 209–210, 图 B-193 to B-196",
+      "start_sec": 68.5,
+      "end_sec": 78.5
+    },
+    {
+      "number": 10,
+      "section": 2,
+      "book_number": 9,
+      "name_zh": "提膝缠头",
+      "name_pinyin": "Tíxī chántóu",
+      "name_en": "Knee Lift, Wrap Around the Head",
+      "name_id": "Angkat Lutut, Belit Kepala",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Broadsword, p. 211, 图 B-197 to B-199",
+      "start_sec": 78.5,
+      "end_sec": 86.0
+    },
+    {
+      "number": 11,
+      "section": 2,
+      "book_number": 10,
+      "name_zh": "弓步平斩",
+      "name_pinyin": "Gōngbù píngzhǎn",
+      "name_en": "Gongbu, Level Chop",
+      "name_id": "Gongbu, Tebasan Datar",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Broadsword, p. 212, 图 B-200",
+      "start_sec": 86.0,
+      "end_sec": 89.0
+    },
+    {
+      "number": 12,
+      "section": 2,
+      "book_number": 11,
+      "name_zh": "仆步带刀",
+      "name_pinyin": "Pūbù dàidāo",
+      "name_en": "Pubu, Draw the Sword",
+      "name_id": "Pubu, Tarik Golok",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Broadsword, p. 212–213, 图 B-201 to B-202",
+      "start_sec": 89.0,
+      "end_sec": 94.0
+    },
+    {
+      "number": 13,
+      "section": 2,
+      "book_number": 12,
+      "name_zh": "歇步下砍",
+      "name_pinyin": "Xiēbù xiàkǎn",
+      "name_en": "Xiebu, Low Hack",
+      "name_id": "Xiebu, Tetakan Rendah",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Broadsword, p. 214, 图 B-203 to B-205",
+      "start_sec": 94.0,
+      "end_sec": 101.5
+    },
+    {
+      "number": 14,
+      "section": 2,
+      "book_number": 13,
+      "name_zh": "左劈刀",
+      "name_pinyin": "Zuǒ pīdāo",
+      "name_en": "Chop Left",
+      "name_id": "Bacok Kiri",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Broadsword, p. 215–216, 图 B-206 to B-210",
+      "start_sec": 101.5,
+      "end_sec": 114.0
+    },
+    {
+      "number": 15,
+      "section": 2,
+      "book_number": 14,
+      "name_zh": "右劈刀",
+      "name_pinyin": "Yòu pīdāo",
+      "name_en": "Chop Right",
+      "name_id": "Bacok Kanan",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Broadsword, p. 216–217, 图 B-211 to B-213",
+      "start_sec": 114.0,
+      "end_sec": 121.5
+    },
+    {
+      "number": 16,
+      "section": 2,
+      "book_number": 15,
+      "name_zh": "歇步按刀",
+      "name_pinyin": "Xiēbù àndāo",
+      "name_en": "Xiebu, Press the Sword",
+      "name_id": "Xiebu, Tekan Golok",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Broadsword, p. 218, 图 B-214 to B-216",
+      "start_sec": 121.5,
+      "end_sec": 129.0
+    },
+    {
+      "number": 17,
+      "section": 2,
+      "book_number": 16,
+      "name_zh": "马步平劈",
+      "name_pinyin": "Mǎbù píngpī",
+      "name_en": "Mabu, Horizontal Chop",
+      "name_id": "Mabu, Bacokan Mendatar",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Broadsword, p. 219, 图 B-217 to B-218",
+      "start_sec": 129.0,
+      "end_sec": 134.0
+    },
+    {
+      "number": 18,
+      "section": 3,
+      "book_number": 17,
+      "name_zh": "弓步撩刀",
+      "name_pinyin": "Gōngbù liāodāo",
+      "name_en": "Gongbu, Upward Slice",
+      "name_id": "Gongbu, Sabetan ke Atas",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Broadsword, p. 220, 图 B-219 to B-220",
+      "start_sec": 134.0,
+      "end_sec": 139.0
+    },
+    {
+      "number": 19,
+      "section": 3,
+      "book_number": 18,
+      "name_zh": "插步反撩",
+      "name_pinyin": "Chābù fǎnliāo",
+      "name_en": "Chabu, Backhand Upward Slice",
+      "name_id": "Chabu, Sabetan Terbalik ke Atas",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Broadsword, p. 220–222, 图 B-221 to B-222",
+      "start_sec": 139.0,
+      "end_sec": 144.0
+    },
+    {
+      "number": 20,
+      "section": 3,
+      "book_number": 19,
+      "name_zh": "转身挂劈",
+      "name_pinyin": "Zhuǎnshēn guàpī",
+      "name_en": "Turn, Hook and Chop",
+      "name_id": "Berbalik, Kait dan Bacok",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Broadsword, p. 222–224, 图 B-223 to B-226",
+      "start_sec": 144.0,
+      "end_sec": 154.0
+    },
+    {
+      "number": 21,
+      "section": 3,
+      "book_number": 20,
+      "name_zh": "仆步下砍",
+      "name_pinyin": "Pūbù xiàkǎn",
+      "name_en": "Pubu, Low Hack",
+      "name_id": "Pubu, Tetakan Rendah",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Broadsword, p. 224, 图 B-227 to B-228",
+      "start_sec": 154.0,
+      "end_sec": 159.0
+    },
+    {
+      "number": 22,
+      "section": 3,
+      "book_number": 21,
+      "name_zh": "架刀前刺",
+      "name_pinyin": "Jiàdāo qiáncì",
+      "name_en": "Block Up, Forward Thrust",
+      "name_id": "Tangkis ke Atas, Tusukan ke Depan",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Broadsword, p. 224–225, 图 B-229 to B-231",
+      "start_sec": 159.0,
+      "end_sec": 166.5
+    },
+    {
+      "number": 23,
+      "section": 3,
+      "book_number": 22,
+      "name_zh": "左斜劈",
+      "name_pinyin": "Zuǒ xiépī",
+      "name_en": "Diagonal Chop Left",
+      "name_id": "Bacokan Serong Kiri",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Broadsword, p. 225–227, 图 B-232 to B-234",
+      "start_sec": 166.5,
+      "end_sec": 174.0
+    },
+    {
+      "number": 24,
+      "section": 3,
+      "book_number": 23,
+      "name_zh": "右斜劈",
+      "name_pinyin": "Yòu xiépī",
+      "name_en": "Diagonal Chop Right",
+      "name_id": "Bacokan Serong Kanan",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Broadsword, p. 227–228, 图 B-235 to B-236",
+      "start_sec": 174.0,
+      "end_sec": 179.0
+    },
+    {
+      "number": 25,
+      "section": 3,
+      "book_number": 24,
+      "name_zh": "虚步藏刀",
+      "name_pinyin": "Xūbù cángdāo",
+      "name_en": "Xubu, Hide the Sword",
+      "name_id": "Xubu, Sembunyikan Golok",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Broadsword, p. 228–229, 图 B-237 to B-239",
+      "start_sec": 179.0,
+      "end_sec": 186.5
+    },
+    {
+      "number": 26,
+      "section": 4,
+      "book_number": 25,
+      "name_zh": "旋转扫刀",
+      "name_pinyin": "Xuánzhuǎn sǎodāo",
+      "name_en": "Spinning Sweep",
+      "name_id": "Sapuan Berputar",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Broadsword, p. 229–231, 图 B-240 to B-244",
+      "start_sec": 186.5,
+      "end_sec": 199.0
+    },
+    {
+      "number": 27,
+      "section": 4,
+      "book_number": 26,
+      "name_zh": "翻身劈刀",
+      "name_pinyin": "Fānshēn pīdāo",
+      "name_en": "Turn Over, Chop",
+      "name_id": "Balik Badan, Bacok",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Broadsword, p. 231–232, 图 B-245 to B-247",
+      "start_sec": 199.0,
+      "end_sec": 206.5
+    },
+    {
+      "number": 28,
+      "section": 4,
+      "book_number": 27,
+      "name_zh": "缠头箭踢",
+      "name_pinyin": "Chántóu jiàntī",
+      "name_en": "Wrap Around the Head, Arrow Kick",
+      "name_id": "Belit Kepala, Tendangan Panah",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Broadsword, p. 233–234, 图 B-248 to B-249",
+      "start_sec": 206.5,
+      "end_sec": 211.5
+    },
+    {
+      "number": 29,
+      "section": 4,
+      "book_number": 28,
+      "name_zh": "仆步按刀",
+      "name_pinyin": "Pūbù àndāo",
+      "name_en": "Pubu, Press the Sword",
+      "name_id": "Pubu, Tekan Golok",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Broadsword, p. 234–236, 图 B-250 to B-253",
+      "start_sec": 211.5,
+      "end_sec": 221.5
+    },
+    {
+      "number": 30,
+      "section": 4,
+      "book_number": 29,
+      "name_zh": "缠头蹬腿",
+      "name_pinyin": "Chántóu dēngtuǐ",
+      "name_en": "Wrap Around the Head, Heel Kick",
+      "name_id": "Belit Kepala, Tendangan Tumit",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Broadsword, p. 236–237, 图 B-254 to B-258",
+      "start_sec": 221.5,
+      "end_sec": 234.0
+    },
+    {
+      "number": 31,
+      "section": 4,
+      "book_number": 30,
+      "name_zh": "虚步藏刀",
+      "name_pinyin": "Xūbù cángdāo",
+      "name_en": "Xubu, Hide the Sword",
+      "name_id": "Xubu, Sembunyikan Golok",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Broadsword, p. 238, 图 B-259 to B-263",
+      "start_sec": 234.0,
+      "end_sec": 246.5
+    },
+    {
+      "number": 32,
+      "section": 4,
+      "book_number": 31,
+      "name_zh": "弓步缠头",
+      "name_pinyin": "Gōngbù chántóu",
+      "name_en": "Gongbu, Wrap Around the Head",
+      "name_id": "Gongbu, Belit Kepala",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Broadsword, p. 240–241, 图 B-264 to B-265",
+      "start_sec": 246.5,
+      "end_sec": 251.5
+    },
+    {
+      "number": 33,
+      "section": 4,
+      "book_number": 32,
+      "name_zh": "并步抱刀",
+      "name_pinyin": "Bìngbù bàodāo",
+      "name_en": "Bingbu, Hold the Sword",
+      "name_id": "Bingbu, Memeluk Golok",
+      "steps": {
+        "en": [],
+        "id": []
+      },
+      "key_points": {
+        "en": [],
+        "id": []
+      },
+      "mistakes": {
+        "en": [],
+        "id": []
+      },
+      "reference": "武术初级教程 上册 (C Junior), Elementary Broadsword, p. 241–242, 图 B-266 to B-271",
+      "start_sec": 251.5,
+      "end_sec": 266.5
+    }
+  ]
+}

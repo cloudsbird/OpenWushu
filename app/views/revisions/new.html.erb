@@ -4,7 +4,7 @@
 <main class="container">
   <%= render "revisions/movement_head", zh: "修改", title: t("revisions.new.title") %>
 
-  <%= form_with url: routine_movement_revisions_path(@routine, @movement), scope: :revision, class: "edit-form" do |form| %>
+  <%= form_with url: routine_movement_revisions_path(@routine.collection, @routine, @movement), scope: :revision, class: "edit-form" do |form| %>
     <% if @revision.errors.any? %>
       <div class="flash flash--alert" role="alert">
         <% @revision.errors.full_messages.each do |message| %><p><%= message %></p><% end %>
@@ -38,7 +38,7 @@
       <div class="field">
         <%= form.label :reference, t("revisions.fields.reference") %>
         <%= form.text_field :reference, value: after["reference"], class: "input", maxlength: 200, "aria-describedby": "reference-hint" %>
-        <span id="reference-hint" class="field__hint"><%= t("revisions.new.reference_hint") %></span>
+        <span id="reference-hint" class="field__hint"><%= t("revisions.new.reference_hint", example: [ @routine.collection.source, @routine.name_en, "p. #{@routine.reference_page || 1}", "图 #{@routine.reference_figure || "A"}-1" ].join(", ")) %></span>
       </div>
     </section>
 
@@ -55,7 +55,7 @@
       </div>
       <div class="admin-actions admin-actions--row">
         <%= form.submit Current.user.can_review? ? t("revisions.new.publish") : t("revisions.new.submit"), class: "btn btn--accent" %>
-        <%= link_to t("revisions.new.cancel"), routine_path(@routine, m: @movement.number), class: "btn" %>
+        <%= link_to t("revisions.new.cancel"), routine_path(@routine.collection, @routine, m: @movement.number), class: "btn" %>
       </div>
       <p class="field__hint"><%= Current.user.can_review? ? t("revisions.new.publish_help") : t("revisions.new.submit_help") %> <%= t("revisions.new.license") %></p>
     </section>

@@ -6,6 +6,9 @@ module RoutinesHelper
 
   STYLE_NAMES = { "taiji" => %w[太极拳 Tàijíquán], "chang" => %w[长拳 Chángquán], "nan" => %w[南拳 Nánquán] }.freeze
 
+  # The competition group in the viewer's translation: "Junior C"
+  def group_name(collection) = t("routines.group", letter: collection.letter)
+
   def clock(seconds)
     seconds = seconds.to_i
     format("%d:%02d", seconds / 60, seconds % 60)
@@ -32,7 +35,7 @@ module RoutinesHelper
   end
 
   def routine_tabs(routine, current)
-    tabs = { learn: [ "学习", routine_path(routine) ], movements: [ "动作名称", movements_routine_path(routine) ] }
+    tabs = { learn: [ "学习", routine_path(routine.collection, routine) ], movements: [ "动作名称", movements_routine_path(routine.collection, routine) ] }
     tag.nav(class: "tabs", "aria-label": t("routines.header.sections")) do
       safe_join(tabs.map do |key, (zh, path)|
         link_to "#{zh} · #{t("routines.header.#{key}")}", path, class: "segmented__item", "aria-current": (key == current ? "page" : nil)

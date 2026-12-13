@@ -22,7 +22,7 @@
           <tbody>
             <% @revisions.each do |revision| %>
               <tr>
-                <td><%= link_to routine_movement_revisions_path(revision.movement.routine, revision.movement) do %><span class="zh"><%= revision.movement.name_zh %></span><% end %><br><span class="muted"><%= revision.movement.routine.name_zh %> · <%= revision.movement.number %></span></td>
+                <td><%= link_to routine_movement_revisions_path(revision.movement.routine.collection, revision.movement.routine, revision.movement) do %><span class="zh"><%= revision.movement.name_zh %></span><% end %><br><span class="muted"><%= revision.movement.routine.name_zh %> · <%= revision.movement.number %></span></td>
                 <td><%= revision.summary %><br><span class="muted mono"><%= l(revision.created_at.to_date) %></span></td>
                 <td><%= render "contributions/status", revision: revision %></td>
                 <td><%= revision.note %><% if revision.note && revision.reviewer %><br><span class="muted">— <%= person(revision.reviewer) %></span><% end %></td>

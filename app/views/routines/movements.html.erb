@@ -8,7 +8,7 @@
       <ol class="index-grid">
         <% moves.each do |m| %>
           <li>
-            <%= link_to routine_path(@routine, m: m.number), class: "move-row", "aria-label": "#{m.number}. #{m.name_zh} #{m.name_pinyin} · #{t("routines.movements.open")}" do %>
+            <%= link_to routine_path(@routine.collection, @routine, m: m.number), class: "move-row", "aria-label": "#{m.number}. #{m.name_zh} #{m.name_pinyin} · #{t("routines.movements.open")}" do %>
               <span class="move-row__num"><span class="move-row__cn"><%= m.cn_number %></span><span class="move-row__n"><%= m.number %></span></span>
               <span class="move-row__names">
                 <span class="move-row__zh"><%= m.name_zh %></span>

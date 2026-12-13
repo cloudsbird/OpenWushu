@@ -1,0 +1,16 @@
+junior_b:
+  slug: junior-b
+  letter: B
+  name_en: IWUF 1st Compulsory Routines
+  name_id: Rangkaian Wajib IWUF ke-1
+  source: IWUF 1st Compulsory Routines (B Junior)
+  position: 1
+
+junior_c:
+  slug: junior-c
+  letter: C
+  name_en: IWUF Elementary Routines
+  name_id: Rangkaian Dasar IWUF
+  source: 武术初级教程 上册 (C Junior)
+  ages: 8–11
+  position: 2

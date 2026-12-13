@@ -6,12 +6,14 @@ class Routine < ApplicationRecord
   CARPET_WIDTH = 14
   CARPET_DEPTH = 8
 
+  belongs_to :collection, inverse_of: :routines
   has_many :movements, -> { order(:number) }, dependent: :destroy, inverse_of: :routine
   has_one_attached :video
 
   translates :name
 
-  validates :slug, presence: true, uniqueness: true, format: { with: /\A[a-z0-9-]+\z/ }
+  # The same routine name (长拳, 刀术 …) exists in more than one collection
+  validates :slug, presence: true, uniqueness: { scope: :collection_id }, format: { with: /\A[a-z0-9-]+\z/ }
   validates :style, inclusion: { in: STYLES }
   validates :status, inclusion: { in: STATUSES }
   validates :name_zh, :name_pinyin, :name_en, :name_id, presence: true

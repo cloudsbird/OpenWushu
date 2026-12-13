@@ -5,7 +5,7 @@
   <section class="panel admin-panel">
     <p class="muted"><%= t("revisions.index.lead") %></p>
     <% if signed_in_user&.can_contribute? %>
-      <div class="admin-actions admin-actions--row"><%= link_to t("revisions.index.edit"), new_routine_movement_revision_path(@routine, @movement), class: "btn btn--accent" %></div>
+      <div class="admin-actions admin-actions--row"><%= link_to t("revisions.index.edit"), new_routine_movement_revision_path(@routine.collection, @routine, @movement), class: "btn btn--accent" %></div>
     <% end %>
   </section>
 
@@ -23,7 +23,7 @@
             </p>
           </div>
           <% if signed_in_user&.can_review? && index.positive? %>
-            <%= button_to t("revisions.index.restore"), restore_routine_movement_revision_path(@routine, @movement, revision), class: "btn", form: { data: { turbo_confirm: t("revisions.index.confirm_restore") } } %>
+            <%= button_to t("revisions.index.restore"), restore_routine_movement_revision_path(@routine.collection, @routine, @movement, revision), class: "btn", form: { data: { turbo_confirm: t("revisions.index.confirm_restore") } } %>
           <% end %>
         </div>
         <details>
@@ -40,7 +40,7 @@
           <p class="muted history__meta"><%= t("revisions.index.origin_help") %></p>
         </div>
         <% if signed_in_user&.can_review? && @revisions.any? %>
-          <%= button_to t("revisions.index.restore"), restore_routine_movement_revision_path(@routine, @movement, @revisions.first, to: "before"), class: "btn", form: { data: { turbo_confirm: t("revisions.index.confirm_restore") } } %>
+          <%= button_to t("revisions.index.restore"), restore_routine_movement_revision_path(@routine.collection, @routine, @movement, @revisions.first, to: "before"), class: "btn", form: { data: { turbo_confirm: t("revisions.index.confirm_restore") } } %>
         <% end %>
       </div>
     </li>

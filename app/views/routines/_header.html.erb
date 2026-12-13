@@ -1,5 +1,6 @@
 <nav class="breadcrumb" aria-label="<%= t("routines.header.breadcrumb") %>">
   <%= link_to t("layout.library"), root_path %>
+  <span aria-hidden="true">/</span><%= link_to "#{routine.collection.name_zh} #{group_name(routine.collection)}", library_path(routine.collection) %>
   <span aria-hidden="true">/</span><span><%= RoutinesHelper::STYLE_NAMES[routine.style].first %> <%= t("routines.styles.#{routine.style}") %></span>
   <span aria-hidden="true">/</span><span aria-current="page"><%= routine.name_zh %></span>
 </nav>
@@ -7,9 +8,9 @@
   <div class="routine-head__title">
     <span class="vtitle" aria-hidden="true"><%= RoutinesHelper::STYLE_NAMES[routine.style].first %></span>
     <div>
-      <h1><%= routine.name_zh %></h1>
+      <h1><%= routine.name_zh %> <span class="badge group-badge" title="<%= routine.collection.name_tr %>"><%= routine.collection.name_zh %> · <%= group_name(routine.collection) %></span></h1>
       <p><%= routine.name_pinyin %> · <strong><%= routine.name_tr %></strong></p>
-      <p style="margin-top: 4px; font-size: 13px"><%= t("routines.header.summary", count: routine.movements.size, duration: clock(routine.duration_sec), sections: t("routines.count.sections", count: routine.section_count)) %></p>
+      <p style="margin-top: 4px; font-size: 13px"><%= t("routines.header.summary", count: routine.movements.size, duration: clock(routine.duration_sec), collection: routine.collection.name_tr, sections: t("routines.count.sections", count: routine.section_count)) %></p>
     </div>
   </div>
   <%= routine_tabs(routine, tab) %>

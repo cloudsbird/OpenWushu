@@ -2,7 +2,7 @@ class Admin::RoutinesController < Admin::BaseController
   before_action :set_routine, except: :index
 
   def index
-    @routines = Routine.ordered.includes(:movements, video_attachment: :blob)
+    @collections = Collection.ordered.includes(routines: [ :movements, { video_attachment: :blob } ])
   end
 
   def edit
@@ -25,7 +25,7 @@ class Admin::RoutinesController < Admin::BaseController
   def update_timings
     timings = params.expect(timings: [ :finish, { starts: {} } ])
     if @routine.retime(timings[:starts].to_h, timings[:finish])
-      redirect_to timings_admin_routine_path(@routine), notice: t("admin.routines.timings_saved", name: @routine.name_zh)
+      redirect_to timings_admin_routine_path(@routine.id), notice: t("admin.routines.timings_saved", name: @routine.name_zh)
     else
       @movements = @routine.movements.to_a
       @starts, @finish = timings[:starts].to_h, timings[:finish]
@@ -35,13 +35,13 @@ class Admin::RoutinesController < Admin::BaseController
 
   def destroy_video
     @routine.video.purge_later
-    redirect_to edit_admin_routine_path(@routine), notice: t("admin.routines.video_removed"), status: :see_other
+    redirect_to edit_admin_routine_path(@routine.id), notice: t("admin.routines.video_removed"), status: :see_other
   end
 
   private
 
   def set_routine
-    @routine = Routine.find_by!(slug: params[:id])
+    @routine = Routine.find(params[:id])
   end
 
   def routine_params

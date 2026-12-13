@@ -1,5 +1,5 @@
 <% if routine.published? %>
-  <%= link_to routine_path(routine), class: "panel card" do %>
+  <%= link_to routine_path(routine.collection, routine), class: "panel card" do %>
     <span class="card__cover">
       <%= routine.card_zh %>
       <span class="card__time"><svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 1 L9 5 L2 9 Z" fill="currentColor"/></svg><%= clock(routine.duration_sec) %></span>
