@@ -88,12 +88,12 @@ Junior C's source is **武术初级教程 (上册)**, edited by 张山 for the I
 | Book page | Routine | Figures |
 |---|---|---|
 | 78 | 初级长拳 Elementary Northern Fist: 起势 1–3, 32 movements in 4 sections, 收势 1–3 | 图 A-192 – A-281 |
-| 196 | 初级刀术 Elementary Broadsword: 起势, 32 movements in 4 sections (no separate 收势) | 图 B-166 – B-271 |
+| 196 | 初级刀术 Elementary Broadsword: 起势, 32 movements in 4 sections; the book's short 收势 (p. 242) is described as the last steps of （三十二） | 图 B-166 – B-271 |
 | 363 | 初级剑术 Elementary Straight Sword: 起势, 32 movements in 4 sections, 收势 | 图 C-254 – C-313 |
 | 490 | 初级棍术 Elementary Staff: 起势, 32 movements in 4 sections, 收势 | 图 D-185 – D-260 |
 | 633 | 初级枪术 Elementary Spear: 起势, 28 movements in 4 sections, 收势 | 图 E-213 – E-303 |
 
-Book page *n* is PDF page *n + 18*. So far only names, order, page and figure citations and a practice clock are seeded; steps and key points are still to be written in our own words.
+Book page *n* is PDF page *n + 19* (zero-based index *n + 18*). All five routines are fully seeded (169 movements, steps and key points in EN/ID), written in our own words from 动作说明: steps keep the book's ①②③ division, and key points merge the ideas of 要点 and 教法提示. Where 教法提示 only refers to the book's basic routines (基础刀术, 基础棍术 …), which OpenWushu does not cover, the reference is left out.
 
 ### Both books
 

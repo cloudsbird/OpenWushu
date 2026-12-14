@@ -50,6 +50,7 @@ class SeedsTest < ActiveSupport::TestCase
     assert_equal 4, changquan.section_count
     assert_equal %w[并步站立 虚步亮掌 并步对拳], changquan.movements.where(section: Movement::OPENING).map(&:name_zh)
     assert changquan.movements.all? { it.reference.start_with?("武术初级教程 上册 (C Junior), Elementary Northern Fist, p. ") }
+    assert junior_c.routines.flat_map(&:movements).all?(&:described?), "every Junior C movement has steps"
     assert_equal "长拳", collections(:junior_b).routines.find_by!(slug: "changquan").name_zh
   end
 end
